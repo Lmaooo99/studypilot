@@ -88,7 +88,11 @@ docker run --rm -e LLM_BASE_URL -e LLM_MODEL -e LLM_API_KEY -e LLM_REASONING_EFF
   studypilot-kuma:stage3 python preflight.py
 ```
 
-The course runner starts `java -jar /workspace/my-agent.jar --eval-session`. The process consumes one UTF-8 JSON object per line with string fields `id` and `input`, plus optional `otlp` settings from the runner. Each reply repeats the ID and includes the agent's output. Diagnostics go to stderr. Inputs in one process share a course and conversation. The next process starts in a separate temporary directory. The fixture above is specific to the local check.
+The course runner starts `java -jar /workspace/my-agent.jar --eval-session`. The process consumes one UTF-8 JSON object per line with string fields `id` and `input`, plus optional `otlp` settings from the runner. Each reply repeats the ID and includes the agent's output. Diagnostics go to stderr.
+
+Inputs in one process share a course. The session-ID assignment discussed on page 2 of the report saves the returned ID for the next turn. [EvalSession.java, line 91](../src/main/java/studypilot/EvalSession.java#L91)
+
+The next process starts in a separate temporary directory. The fixture above is specific to the local check.
 
 ## Run the ten official Cases
 

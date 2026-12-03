@@ -19,4 +19,4 @@ The Judge returned two passes, six issues and two insufficient-evidence decision
 
 All 30 submissions had complete trace and file capture. The runner recorded 30 model calls and 10 executed tools. The traces contain arguments and results for 10 tool calls. No spans were dropped. The observed changed files were course and conversation records and the local model-usage log. Raw provider prompts and replies, the contents of changed files, and private runner logs are omitted. The generated Cases use fictional courses and learners.
 
-[Agent profile](../../requirement.md) · [Local retests](../retest.json) · [Build instructions](../../README.md)
+[Agent profile](../../requirement.md) · [Initial local retests](../retest.json) · [Tutoring retests covering all ten cases](../tutoring-retest.json) · [Build instructions](../../README.md)

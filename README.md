@@ -1,9 +1,17 @@
 # StudyPilot
 
 StudyPilot is the EECS3311 course project for an AI study and learning agent.
-The Stage 1 design is in [Stage1-Report.pdf](Stage1-Report.pdf).
 
-## Current status
+## Stage 3 testing and validation
+
+[Stage 3 testing report](stage3/stage3-report.pdf) · [Build and test instructions](stage3/README.md) · [Evidence for all 10 KUMA cases](stage3/evidence/official/README.md)
+
+The report reviews the original hosted evaluations and the local retests after the tutoring fixes.
+On Java 17, the final implementation passed 382 JUnit 4 tests in 48 classes and all five packaged CLI checks. [Tested revision 6724777](https://github.com/Lmaooo99/studypilot/commit/6724777fad0d88d535a4b3a867af3b57b59dbd05)
+
+## Stage 2 implementation
+
+[Stage 1 design](Stage1-Report.pdf) · [Stage 2 implementation report](stage2-report.pdf)
 
 Period 1 implements F01-F05: course/material import, summaries, concepts,
 questions with checked citation IDs, and flashcard generation/review, plus basic
@@ -12,15 +20,13 @@ suggestions, F08 saved attempts with objective and model-based grading, F09
 weak-topic reports and F10 dated study plans. Failed grades can be retried or
 self-assessed against the saved answer and rubric. Period 3 completes F11 progress
 recovery and F12: the assistant plans and runs six tools with saved conversation
-context, step-result references and bounded retry/replan recovery. The current
-Java 17 clean build passes 361 JUnit 4 tests, including study/agent restart tests.
+context, step-result references and bounded retry/replan recovery.
 A November 10 native GUI/CLI recording demonstrates all twelve features and the agent.
 The student completed a focused guided review of later core paths; this is not an
 exhaustive review of every source line. The [native demonstration](https://www.youtube.com/watch?v=eNrlBO0PAuY)
 is Unlisted; signed-out playback and twelve feature plus two CLI timestamp links
 were verified. The video offers 1080p60 HD.
 
-The seven-section implementation report is in [stage2-report.pdf](stage2-report.pdf).
 Updated editable diagrams and PNG exports
 are in [docs/uml](docs/uml). The [demonstration index](demo/README.md) describes the
 November 10 native recording, feature timestamps and viewing-link status.
@@ -29,6 +35,7 @@ November 10 native recording, feature timestamps and viewing-link status.
 
 - JDK 17 or newer
 - Internet access for the first Maven Wrapper build
+- Python 3.9 or newer for the Stage 3 packaged CLI checks
 
 ```sh
 ./mvnw clean verify
@@ -40,8 +47,8 @@ On Windows, use `mvnw.cmd clean verify` for the build. Eclipse can import the
 repository as an existing Maven project. Use main class `studypilot.CLI`, program
 argument `gui`, and the repository root as the working directory.
 Run all commands from the repository root so `.env` and relative data paths resolve
-consistently. The first build downloads Maven 3.10.0, PDFBox 3.0.8, org.json and
-JUnit 4.13.2 through the wrapper and Maven.
+consistently. The wrapper downloads Maven 3.10.0. Project dependencies include
+PDFBox 3.0.8, org.json, OpenTelemetry 1.68.0 for evaluation tracing, and JUnit 4.13.2 for tests.
 
 ## Local configuration
 
@@ -483,18 +490,15 @@ transaction. Use one writable application instance per data directory.
 
 ```sh
 ./mvnw clean verify
+python3 stage3/tests/test_packaged_cli.py -v
 ```
 
-The default tests use temporary directories and a test-only MockLLMClient. They do
-not call a paid API. HTTP adapter tests use a local HTTP server. Test doubles are
-excluded from the application JAR. Live checks of summaries, concepts, cited
+The JUnit tests use temporary directories, a test-only MockLLMClient and a local
+HTTP server for adapter tests. The five CLI checks start the packaged JAR. Both
+suites run without a paid API key. Test doubles are excluded from the application
+JAR. Live checks of summaries, concepts, cited
 answers, cards, quizzes, grading, weak-topic explanations and plans are recorded
 separately in the development log.
-
-The [Stage 3 testing report](stage3/stage3-report.pdf) covers the ten original KUMA Cases, the defects they exposed and the local retests. The [testing instructions](stage3/README.md) and [case evidence index](stage3/evidence/official/README.md) give the commands and original results.
-The seven-section report, updated UML and native demonstration index are linked below.
-Section 5 reports scoped tool tokens and approximate API-equivalent costs. Actual
-project payments are not allocated; the final published-source clone still requires verification.
 
 ## Stage 2 tracking
 
@@ -506,4 +510,5 @@ project payments are not allocated; the final published-source clone still requi
 - [Usage checkpoint](docs/usage-checkpoint.json)
 
 The working record supplies the feature, design-change and collaboration details
-used in the Stage 2 report.
+used in the Stage 2 report. Section 5 of that report gives token counts for the
+recorded sessions and estimates their API-equivalent costs.
