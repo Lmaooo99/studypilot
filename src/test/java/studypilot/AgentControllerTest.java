@@ -157,8 +157,40 @@ public class AgentControllerTest {
         assertTrue(result.needsClarification());
         assertTrue(result.getFinalAnswer().contains("no weakest topic is identified"));
         assertTrue(result.getFinalAnswer().contains("Which topic"));
+        String clarification = result.getResults().get("step1").getErrorMessage();
+        String answer = result.getFinalAnswer();
+        assertTrue(answer.contains(clarification));
+        assertEquals(answer.indexOf(clarification), answer.lastIndexOf(clarification));
         assertEquals(1, result.getResults().size());
         assertTrue(facade.listQuizzes(course.getId()).isEmpty());
+    }
+
+    @Test
+    public void reportsZeroSavedQuestionsWhenACourseHasNoMaterial() {
+        Course empty = facade.createCourse("Software Design");
+        JSONObject arguments = new JSONObject().put("topic", "Recursion").put("count", "5")
+                .put("difficulty", "medium").put("types", "multiple-choice");
+        llm.reply(plan(step("step1", "quiz", arguments)));
+        AgentResult result = facade.runAgent(empty.getId(), null, "Generate five medium multiple-choice questions on Recursion.");
+        assertEquals(ResultStatus.INSUFFICIENT_DATA, result.getStatus());
+        assertTrue(facade.listQuizzes(empty.getId()).isEmpty());
+        assertTrue(result.getFinalAnswer().contains("Questions saved: 0."));
+        assertTrue(result.getFinalAnswer().contains("Please import course material"));
+        assertEquals(1, llm.getPrompts().size());
+    }
+
+    @Test
+    public void presentsAnAnswerToolsMissingMaterialMessageOnce() {
+        Course empty = facade.createCourse("Software Design");
+        String question = "Which course requirements are in my notes?";
+        llm.reply(plan(step("step1", "answer", new JSONObject().put("question", question))));
+        AgentResult result = facade.runAgent(empty.getId(), null, question);
+        assertEquals(ResultStatus.INSUFFICIENT_DATA, result.getStatus());
+        String message = result.getResults().get("step1").getErrorMessage();
+        String answer = result.getFinalAnswer();
+        assertFalse(message.isBlank());
+        assertTrue(answer.contains(message));
+        assertEquals(answer.indexOf(message), answer.lastIndexOf(message));
     }
 
     @Test

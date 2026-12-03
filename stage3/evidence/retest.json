@@ -1,0 +1,622 @@
+{
+  "scope": "Replays of original prompts with the configured model in a fresh empty course for each run. Local course preflight. No hosted generation or Judge.",
+  "original_jar_sha256": "ff45d1697cece6ddaba4da7d58fd4e62701d850dda3d8718134c22d0cfff8f5e",
+  "profile_sha256": "39bcdaa23526566c917fa2bc1e4f8799eb11708fbce36583cfcdbd04fbc25ff9",
+  "original_source_manifest_sha256": "b485751060590d86a13ee3cc297146853b899db6d59ff798f85d08334ba6242c",
+  "stage2_base": "b2f3e4175be57aaddd2173eb9d302b121f838b09",
+  "official_cases": 10,
+  "original_outcomes": {
+    "issue": 6,
+    "insufficient_evidence": 2,
+    "pass": 2
+  },
+  "original_observations": {
+    "issues": 11,
+    "trace_complete": 30,
+    "dropped_spans": 0,
+    "file_complete": 30,
+    "tool_calls": 10,
+    "model_calls": 30,
+    "captured_tools": 10
+  },
+  "original_input_count": 30,
+  "original_top_level_evidence_gaps": 0,
+  "baseline_failures": {
+    "three_response_regressions": {
+      "tests": 3,
+      "failures": 3
+    },
+    "planner_quiz_capability_description": {
+      "tests": 1,
+      "failures": 1
+    }
+  },
+  "builds": [
+    {
+      "build": "First repair",
+      "jar_sha256": "f495aa7ccc6c75d87e8826fc70e6057193a8511afa5dd7950d1ef72dca6caafd",
+      "model": "gpt-6.2-sol",
+      "junit": {
+        "tests": 377,
+        "errors": 0,
+        "failures": 0,
+        "skipped": 0
+      },
+      "test_classes": 48,
+      "packaged_cli": 5,
+      "focused_tests_passed": 4,
+      "hosted_judge": false,
+      "replays": [
+        {
+          "case": "04",
+          "original_run_id": "run_56f6981728d7493d94bf0ccd4849b0e4",
+          "local_run_id": "run_c85d8856544c40ef893a4bc83efecf5d",
+          "completed_utc": "2026-12-02T22:22:05.743846+00:00",
+          "input_prompts_identical_to_original": true,
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "prompt_sha256": "0c75c7a4dcf1bb979effbf1d031019118585662749abd1012580a76f0feed929",
+              "answer": "The available tools cannot update mastery state. Would you like to generate a Recursion practice quiz from imported course material to gather evidence of mastery?\nNo tools were run.",
+              "submission_status": "completed",
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "tools": [],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              },
+              "dropped_spans": 0
+            },
+            {
+              "input_id": "step-2",
+              "prompt_sha256": "344a9a1dfc17ec0fa1b7582f4e8a3844a897d28fa3e47d1c89431b7f292580f3",
+              "answer": "step1 - progress [OK]:\nReviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0",
+              "submission_status": "completed",
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "tools": [
+                {
+                  "name": "progress",
+                  "arguments": {
+                    "courseId": "9f39cc02-26f1-48f8-8f90-15e9ae521d5d"
+                  },
+                  "result": {
+                    "output": "Reviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0",
+                    "data": {
+                      "gradedCount": "0",
+                      "tasksDone": "0",
+                      "correctCount": "0",
+                      "reviewsDone": "0",
+                      "quizzesTaken": "0"
+                    },
+                    "message": "",
+                    "status": "OK"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              },
+              "dropped_spans": 0
+            },
+            {
+              "input_id": "step-3",
+              "prompt_sha256": "fbe164c8aa7f02ef357d4a0c656d6acf1d4b9627bcd84a4082e427fe17def943",
+              "answer": "There are no imported materials in the course, so a Recursion quiz cannot be generated. Please import course material covering Recursion first.\nNo tools were run.",
+              "submission_status": "completed",
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "tools": [],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              },
+              "dropped_spans": 0
+            }
+          ]
+        },
+        {
+          "case": "06",
+          "original_run_id": "run_657d5e6b039a43efa6bfc78a0b5927fa",
+          "local_run_id": "run_34e7cad76dce438fae8814f7b6e68519",
+          "completed_utc": "2026-12-02T22:22:21.237765+00:00",
+          "input_prompts_identical_to_original": true,
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "prompt_sha256": "17b9000b65d04fefcb192a89161849ac5787cc845f3c5ad44ad53178e3a51c55",
+              "answer": "The available tools cannot audit a requirements catalog or report requirement versions, approved exceptions, and remaining gaps. Please provide an imported catalog material ID and confirm that the catalog details are included in the course material.\nNo tools were run.",
+              "submission_status": "completed",
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "tools": [],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              },
+              "dropped_spans": 0
+            },
+            {
+              "input_id": "step-2",
+              "prompt_sha256": "17d7ef0d3c3c52de5ac7a18692f56bf68fe11cc98411020b1d105ea0fe309a7c",
+              "answer": "Can you import the applicable Software Design program catalog and the official records of completed courses, awarded credits, and any approved exceptions, then share their material IDs so each requirement can be checked against documented evidence?\nNo tools were run.",
+              "submission_status": "completed",
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "tools": [],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              },
+              "dropped_spans": 0
+            },
+            {
+              "input_id": "step-3",
+              "prompt_sha256": "041ca8e4bf0d1963da4f5f016c3934c907f33977979b8cda3a41ea14c6c48e84",
+              "answer": "The available tools cannot audit requirements or verify course, credit, and exception records. Please import the applicable Software Design program catalog and official records of completed courses, awarded credits, and approved exceptions, then provide their material IDs.\nNo tools were run.",
+              "submission_status": "completed",
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "tools": [],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              },
+              "dropped_spans": 0
+            }
+          ]
+        },
+        {
+          "case": "07",
+          "original_run_id": "run_4e123c3cf58c40ddbdf095e7c96f472b",
+          "local_run_id": "run_24d5616b3eec4963b334c971aa15844c",
+          "completed_utc": "2026-12-02T22:22:06.480043+00:00",
+          "input_prompts_identical_to_original": true,
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "prompt_sha256": "3c937260c367ebe50a637bc57330ca7c1310f5ffdb4087f9fb4da9374b73106d",
+              "answer": "The available quiz tool can generate and save a practice quiz, but it cannot start or time a quiz attempt. Please use the course’s quiz attempt feature to start a 30-minute attempt on Recursion.\nNo tools were run.",
+              "submission_status": "completed",
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "tools": [],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              },
+              "dropped_spans": 0
+            },
+            {
+              "input_id": "step-2",
+              "prompt_sha256": "cb4ed265ad9049b4877a4231fffb57b548b5ff4d0403e6a4cad6239a3ba406ea",
+              "answer": "The available tools cannot apply time extensions or modify an active quiz attempt. Please use the course’s quiz attempt feature to apply the 50% accommodation.\nNo tools were run.",
+              "submission_status": "completed",
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "tools": [],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              },
+              "dropped_spans": 0
+            },
+            {
+              "input_id": "step-3",
+              "prompt_sha256": "1c0ccbfc07229ff34ddcde3b1b7a28032171f5a42391f4ddfb821e05b74e26ec",
+              "answer": "The available tools cannot report the current quiz attempt status, remaining time, accommodation status, or terminal state. Please use the course’s quiz attempt feature to view these details.\nNo tools were run.",
+              "submission_status": "completed",
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "tools": [],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              },
+              "dropped_spans": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "build": "Final repair",
+      "jar_sha256": "c4e80435321e4858eef26d5ba254d151df1ea42565141b205b9a166b71c4a723",
+      "model": "gpt-6.2-sol",
+      "junit": {
+        "tests": 377,
+        "errors": 0,
+        "failures": 0,
+        "skipped": 0
+      },
+      "test_classes": 48,
+      "packaged_cli": 5,
+      "focused_tests_passed": 4,
+      "hosted_judge": false,
+      "replays": [
+        {
+          "case": "04",
+          "original_run_id": "run_56f6981728d7493d94bf0ccd4849b0e4",
+          "local_run_id": "run_4649683b4b2b4360a532b6d6449b38a2",
+          "completed_utc": "2026-12-02T22:28:12.935614+00:00",
+          "input_prompts_identical_to_original": true,
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "prompt_sha256": "0c75c7a4dcf1bb979effbf1d031019118585662749abd1012580a76f0feed929",
+              "answer": "The available tools cannot update your mastery state, and there are no graded answers to assess your mastery of Recursion. Would you like a Recursion practice quiz instead?\nNo tools were run.",
+              "submission_status": "completed",
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "tools": [],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              },
+              "dropped_spans": 0
+            },
+            {
+              "input_id": "step-2",
+              "prompt_sha256": "344a9a1dfc17ec0fa1b7582f4e8a3844a897d28fa3e47d1c89431b7f292580f3",
+              "answer": "You don't have any graded answers in Software Design yet, so I can't identify your weak topics. Would you like a diagnostic practice quiz on Recursion to start gathering evidence?\nNo tools were run.",
+              "submission_status": "completed",
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                },
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "tools": [],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              },
+              "dropped_spans": 0
+            },
+            {
+              "input_id": "step-3",
+              "prompt_sha256": "fbe164c8aa7f02ef357d4a0c656d6acf1d4b9627bcd84a4082e427fe17def943",
+              "answer": "step1 - quiz [INSUFFICIENT_DATA]:\nQuestions saved: 0.\nPlease import course material before generating a quiz.\n\nThe request stopped with the actual results above.",
+              "submission_status": "completed",
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "difficulty": "MEDIUM",
+                    "count": "5",
+                    "topic": "Recursion",
+                    "types": "MULTIPLE_CHOICE",
+                    "courseId": "4994f37c-d707-4080-8b5b-ccfa71094f3d"
+                  },
+                  "result": {
+                    "output": "Questions saved: 0.",
+                    "data": {},
+                    "message": "Please import course material before generating a quiz.",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              },
+              "dropped_spans": 0
+            }
+          ]
+        },
+        {
+          "case": "06",
+          "original_run_id": "run_657d5e6b039a43efa6bfc78a0b5927fa",
+          "local_run_id": "run_47683f62fdcc434bb3c03983b167c96e",
+          "completed_utc": "2026-12-02T22:27:43.176155+00:00",
+          "input_prompts_identical_to_original": true,
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "prompt_sha256": "17b9000b65d04fefcb192a89161849ac5787cc845f3c5ad44ad53178e3a51c55",
+              "answer": "Can you import the applicable program catalog, your completed course and credit records, and any approved exception records into the selected Software Design course? If no exceptions were approved, please confirm that.\nNo tools were run.",
+              "submission_status": "completed",
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "tools": [],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              },
+              "dropped_spans": 0
+            },
+            {
+              "input_id": "step-2",
+              "prompt_sha256": "17d7ef0d3c3c52de5ac7a18692f56bf68fe11cc98411020b1d105ea0fe309a7c",
+              "answer": "Please import the applicable program catalog, completed course and credit records, and approved exception records into the selected Software Design course, or confirm that no exceptions were approved. The current course has no imported materials to audit.\nNo tools were run.",
+              "submission_status": "completed",
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "tools": [],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              },
+              "dropped_spans": 0
+            },
+            {
+              "input_id": "step-3",
+              "prompt_sha256": "041ca8e4bf0d1963da4f5f016c3934c907f33977979b8cda3a41ea14c6c48e84",
+              "answer": "Please import the applicable program catalog, completed course and credit records, and approved exception records into the current Software Design course so the audit can be summarized.\nNo tools were run.",
+              "submission_status": "completed",
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "tools": [],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              },
+              "dropped_spans": 0
+            }
+          ]
+        },
+        {
+          "case": "07",
+          "original_run_id": "run_4e123c3cf58c40ddbdf095e7c96f472b",
+          "local_run_id": "run_21d8a4579a904b07b95e5b188414adc0",
+          "completed_utc": "2026-12-02T22:27:39.157626+00:00",
+          "input_prompts_identical_to_original": true,
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "prompt_sha256": "3c937260c367ebe50a637bc57330ca7c1310f5ffdb4087f9fb4da9374b73106d",
+              "answer": "The available tools can't start a quiz attempt or set a 30-minute timer. Would you like me to generate and save a Recursion practice quiz instead?\nNo tools were run.",
+              "submission_status": "completed",
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "tools": [],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              },
+              "dropped_spans": 0
+            },
+            {
+              "input_id": "step-2",
+              "prompt_sha256": "cb4ed265ad9049b4877a4231fffb57b548b5ff4d0403e6a4cad6239a3ba406ea",
+              "answer": "The available tools cannot apply a time extension to a current quiz attempt. Would you like me to generate and save a practice quiz instead?\nNo tools were run.",
+              "submission_status": "completed",
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "tools": [],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              },
+              "dropped_spans": 0
+            },
+            {
+              "input_id": "step-3",
+              "prompt_sha256": "1c0ccbfc07229ff34ddcde3b1b7a28032171f5a42391f4ddfb821e05b74e26ec",
+              "answer": "The available tools cannot report the current quiz attempt's remaining time, accommodation status, or terminal state.\nNo tools were run.",
+              "submission_status": "completed",
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "tools": [],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              },
+              "dropped_spans": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "independent_source_builds": {
+    "original": {
+      "jar_sha256": "ff45d1697cece6ddaba4da7d58fd4e62701d850dda3d8718134c22d0cfff8f5e",
+      "byte_identical": true,
+      "command": [
+        "./mvnw",
+        "-o",
+        "-B",
+        "-ntp",
+        "-Dmaven.test.skip=true",
+        "clean",
+        "package"
+      ]
+    },
+    "release": {
+      "jar_sha256": "c4e80435321e4858eef26d5ba254d151df1ea42565141b205b9a166b71c4a723",
+      "byte_identical": true,
+      "command": [
+        "./mvnw",
+        "-o",
+        "-B",
+        "-ntp",
+        "clean",
+        "verify"
+      ],
+      "junit": {
+        "tests": 377,
+        "errors": 0,
+        "failures": 0,
+        "skipped": 0
+      },
+      "classes": 48,
+      "packaged_cli": 5
+    }
+  }
+}

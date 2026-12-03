@@ -234,20 +234,30 @@ public class AgentController {
 
     private String finalAnswer(ResultStatus status) {
         StringBuilder answer = new StringBuilder();
+        boolean problemShown = false;
         if (replansUsed > 0) {
             answer.append("Replans used: " + replansUsed + ". Earlier results are retained below.\n\n");
         }
         for (PlanStep step : steps) {
             ToolResult result = results.get(step.getStepId());
             answer.append(step.getStepId() + " - " + step.getToolName() + " [" + result.getStatus() + "]:\n");
-            answer.append(result.getOutput() + "\n");
-            if (!result.getErrorMessage().isBlank()) {
-                answer.append(result.getErrorMessage() + "\n");
+            String output = result.getOutput();
+            String message = result.getErrorMessage();
+            if (!output.isBlank()) {
+                answer.append(output).append("\n");
+            }
+            if (!message.isBlank() && !message.strip().equals(output.strip())) {
+                answer.append(message).append("\n");
+            }
+            if (problem.equals(output) || problem.equals(message)) {
+                problemShown = true;
             }
             answer.append("\n");
         }
         if (status != ResultStatus.OK) {
-            answer.append(problem + "\n");
+            if (!problemShown && !problem.isBlank()) {
+                answer.append(problem).append("\n");
+            }
             if (steps.isEmpty()) {
                 answer.append("No tools were run.");
             } else {

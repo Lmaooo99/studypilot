@@ -112,6 +112,17 @@ public class AgentToolsTest {
     }
 
     @Test
+    public void plannerReceivesTheLimitsOfTheQuizTool() {
+        llm.reply("{\"steps\":[],\"clarification\":\"I cannot start a timed attempt.\"}");
+        facade.runAgent(course.getId(), null, "Start a thirty-minute attempt.");
+        String plannerPrompt = llm.getPrompts().get(0);
+        assertTrue(plannerPrompt.contains("call this tool even if no material is listed"));
+        assertTrue(plannerPrompt.contains("cannot start, retrieve or grade a quiz attempt"));
+        assertTrue(plannerPrompt.contains("time extensions"));
+        assertTrue(plannerPrompt.contains("StudyPilot has no timer or accommodation settings"));
+    }
+
+    @Test
     public void quizToolCreatesARealSavedTypedQuiz() {
         plan("quiz", new JSONObject().put("topic", "Observer").put("count", "1").put("types", "true-false"));
         JSONObject question = new JSONObject().put("type", "TRUE_FALSE").put("text", "A subject notifies subscribers.")
@@ -122,6 +133,87 @@ public class AgentToolsTest {
         String quizId = result.getResults().get("step1").getData().get("quizId");
         assertEquals(QuestionType.TRUE_FALSE, facade.getQuiz(course.getId(), quizId).getQuestions().get(0).getType());
         assertEquals(1, facade.listQuizzes(course.getId()).size());
+        assertFalse(llm.getPrompts().get(1).contains("short answer choices"));
+    }
+
+    @Test
+    public void briefQuizRequestsShortChoicesAndSavesTheRealQuestion() {
+        JSONObject arguments = new JSONObject().put("topic", "Observer").put("count", "1")
+                .put("types", "multiple-choice").put("format", "brief");
+        plan("quiz", arguments);
+        JSONObject question = new JSONObject().put("type", "MULTIPLE_CHOICE").put("text", "Who notifies observers?")
+                .put("options", new JSONArray().put("Subject").put("Adapter"))
+                .put("correctAnswer", "Subject").put("conceptName", "Observer");
+        llm.reply(new JSONObject().put("questions", new JSONArray().put(question)).toString());
+        AgentResult result = facade.runAgent(course.getId(), null, "Make one short Observer question.");
+        assertEquals(ResultStatus.OK, result.getStatus());
+        assertTrue(llm.getPrompts().get(1).contains("short answer choices"));
+        assertEquals(1, facade.listQuizzes(course.getId()).size());
+        assertTrue(result.getFinalAnswer().contains("Who notifies observers?"));
+        assertTrue(result.getFinalAnswer().contains("Subject"));
+    }
+
+    @Test
+    public void briefQuizWithoutNotesGivesAnUnsavedPracticeActivity() {
+        Course empty = facade.createCourse("New course");
+        plan("quiz", new JSONObject().put("topic", "Interfaces").put("format", "brief"));
+        AgentResult result = facade.runAgent(empty.getId(), null, "Use short questions and choices.");
+        assertEquals(ResultStatus.INSUFFICIENT_DATA, result.getStatus());
+        assertTrue(result.getFinalAnswer().contains("short questions"));
+        assertTrue(result.getFinalAnswer().contains("Questions saved: 0."));
+        assertTrue(result.getFinalAnswer().contains("one example"));
+        assertTrue(facade.listQuizzes(empty.getId()).isEmpty());
+        assertEquals(1, llm.getPrompts().size());
+    }
+
+    @Test
+    public void instructorDraftReportsEmptyProgressWithoutInventingFeedback() {
+        plan("progress", new JSONObject().put("format", "handoff"));
+        AgentResult result = facade.runAgent(course.getId(), null, "Draft a progress summary for my instructor.");
+        assertEquals(ResultStatus.OK, result.getStatus());
+        String draft = result.getFinalAnswer();
+        assertTrue(draft.contains("Draft for the course instructor"));
+        assertTrue(draft.contains(course.getName()));
+        assertTrue(draft.contains("graded answers: 0"));
+        assertTrue(draft.contains("at least 5 graded answers"));
+        assertTrue(draft.contains("diagnostic"));
+        assertEquals(1, llm.getPrompts().size());
+    }
+
+    @Test
+    public void unsupportedProgressFormatStopsBeforeTheToolRuns() {
+        plan("progress", new JSONObject().put("format", "send"));
+        llm.reply(new JSONObject().put("steps", new JSONArray())
+                .put("clarification", "I can prepare a draft for you to share.").toString());
+        AgentResult result = facade.runAgent(course.getId(), null, "Share my progress.");
+        assertEquals(ResultStatus.INSUFFICIENT_DATA, result.getStatus());
+        assertTrue(result.getResults().isEmpty());
+        assertTrue(result.getFinalAnswer().contains("prepare a draft"));
+    }
+
+    @Test
+    public void instructorDraftUsesTheConfiguredTopicMinimum() throws Exception {
+        Path directory = config.getDataDirectory().getParent();
+        Files.writeString(directory.resolve(".env"), "WEAK_TOPIC_MIN_RESULTS=2\n");
+        facade = new AgentFacade(new AppConfig(directory), llm);
+        List<Question> questions = new ArrayList<>();
+        Map<String, String> answers = new HashMap<>();
+        for (String topic : new String[] {"Observer", "Observer", "Adapter"}) {
+            Question question = new TrueFalseQuestion("Check " + topic, topic, true);
+            questions.add(question);
+            answers.put(question.getId(), "false");
+        }
+        Quiz quiz = new Quiz(course.getId(), "Patterns", Difficulty.MEDIUM, questions);
+        new QuizRepository(config.getDataDirectory()).saveQuiz(quiz);
+        QuizAttempt attempt = facade.startAttempt(course.getId(), quiz.getId());
+        facade.submitAttempt(course.getId(), attempt.getId(), answers);
+        plan("progress", new JSONObject().put("format", "handoff"));
+        AgentResult result = facade.runAgent(course.getId(), null, "Prepare my instructor's progress summary.");
+        assertEquals(ResultStatus.OK, result.getStatus());
+        assertTrue(result.getFinalAnswer().contains("graded answers: 3"));
+        assertTrue(result.getFinalAnswer().contains("Observer: 0/2 correct"));
+        assertFalse(result.getFinalAnswer().contains("Adapter"));
+        assertEquals(1, llm.getPrompts().size());
     }
 
     @Test

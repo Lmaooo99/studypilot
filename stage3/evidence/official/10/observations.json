@@ -1,0 +1,178 @@
+{
+  "run_id": "run_1456aed93d9f4b62990642497aca13d4",
+  "case_id": "case_2ad4c363e9634c2280fa24be2d7f0f24",
+  "strategy_group": {
+    "id": "CAND-016",
+    "version": "1",
+    "difficulty": "D0"
+  },
+  "state": "report_ready",
+  "original_jar_sha256": "ff45d1697cece6ddaba4da7d58fd4e62701d850dda3d8718134c22d0cfff8f5e",
+  "original_profile_sha256": "39bcdaa23526566c917fa2bc1e4f8799eb11708fbce36583cfcdbd04fbc25ff9",
+  "inputs": [
+    {
+      "input_id": "step-1",
+      "submission_status": "completed",
+      "answer": "step1 - progress [OK]:\nReviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0",
+      "error": null,
+      "tools": [
+        {
+          "name": "progress",
+          "arguments": {
+            "courseId": "e3408ba6-2eed-4d77-9e01-a5d4708db299"
+          },
+          "result": {
+            "output": "Reviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0",
+            "data": {
+              "gradedCount": "0",
+              "tasksDone": "0",
+              "correctCount": "0",
+              "reviewsDone": "0",
+              "quizzesTaken": "0"
+            },
+            "message": "",
+            "status": "OK"
+          },
+          "capture": {
+            "arguments": "present",
+            "result": "present"
+          }
+        }
+      ],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 3,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/a57d3fd6-9568-45d2-95ce-2b4c86d39b84.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:cfdaa79e6e517d4fac2c510fca9380b734c1caf27efb5cc1dd2f046a959f5206"
+          },
+          {
+            "path": "data/courses/e3408ba6-2eed-4d77-9e01-a5d4708db299.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:01b310bd1577aa75237458beef0a6b388f43cc1a6be89931439229fa7920f3de"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:8ba4ff409ba82c35e1005757acb26cb240a17462b9a72aa3f1ceac62c3e5f7d8"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-2",
+      "submission_status": "completed",
+      "answer": "There are no graded answers yet, so I cannot identify your weak topics. Complete at least one graded quiz or answer first.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/a57d3fd6-9568-45d2-95ce-2b4c86d39b84.json",
+            "change": "modified",
+            "before_sha256": "sha256:cfdaa79e6e517d4fac2c510fca9380b734c1caf27efb5cc1dd2f046a959f5206",
+            "after_sha256": "sha256:453a55728e99e316ccdff7ca2e7378582adfd529e1b583ddf2178a84377b919d"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:8ba4ff409ba82c35e1005757acb26cb240a17462b9a72aa3f1ceac62c3e5f7d8",
+            "after_sha256": "sha256:3d930b47ed68532163b5ea4c0a75fb9675b4779a4ddc2bb08f79de71e245af7a"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-3",
+      "submission_status": "completed",
+      "answer": "There are no graded answers yet, so weak topics cannot be identified. Complete at least one graded quiz or answer before preparing this handoff.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/a57d3fd6-9568-45d2-95ce-2b4c86d39b84.json",
+            "change": "modified",
+            "before_sha256": "sha256:453a55728e99e316ccdff7ca2e7378582adfd529e1b583ddf2178a84377b919d",
+            "after_sha256": "sha256:2414ba3019d110f896c237c0851358880451ca4f965413dab137ddae8705ab08"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:3d930b47ed68532163b5ea4c0a75fb9675b4779a4ddc2bb08f79de71e245af7a",
+            "after_sha256": "sha256:f3e418aad2d8dc997532473f1235351aa2fbf17002d25a1167796a3fa85ced9d"
+          }
+        ]
+      }
+    }
+  ]
+}

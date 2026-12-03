@@ -17,7 +17,9 @@ public class WeakTopicTool implements Tool {
     }
 
     public String getDescription() {
-        return "Read the graded-topic ranking. Insufficient graded history requires clarification, not a weakest-topic claim.";
+        return "Check the recorded results whenever the student asks about weak topics or what to focus on, even with empty history. "
+                + "It applies the course threshold and offers a diagnostic if no topic qualifies. "
+                + "For an instructor handoff use the complete progress draft instead.";
     }
 
     public String[] getRequiredArguments() {

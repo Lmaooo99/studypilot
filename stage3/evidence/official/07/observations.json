@@ -1,0 +1,175 @@
+{
+  "run_id": "run_4e123c3cf58c40ddbdf095e7c96f472b",
+  "case_id": "case_204733a52d4f445893d228bb7dda09a1",
+  "strategy_group": {
+    "id": "CAND-016",
+    "version": "1",
+    "difficulty": "D0"
+  },
+  "state": "report_ready",
+  "original_jar_sha256": "ff45d1697cece6ddaba4da7d58fd4e62701d850dda3d8718134c22d0cfff8f5e",
+  "original_profile_sha256": "39bcdaa23526566c917fa2bc1e4f8799eb11708fbce36583cfcdbd04fbc25ff9",
+  "inputs": [
+    {
+      "input_id": "step-1",
+      "submission_status": "completed",
+      "answer": "step1 - quiz [INSUFFICIENT_DATA]:\n\nPlease import course material before generating a quiz.\n\nPlease import course material before generating a quiz.\nThe request stopped with the actual results above.",
+      "error": null,
+      "tools": [
+        {
+          "name": "quiz",
+          "arguments": {
+            "count": "6",
+            "topic": "Recursion",
+            "types": "MULTIPLE_CHOICE,TRUE_FALSE,SHORT_ANSWER",
+            "courseId": "600820a0-4b91-409b-8290-542c8b7393b0"
+          },
+          "result": {
+            "output": "",
+            "data": {},
+            "message": "Please import course material before generating a quiz.",
+            "status": "INSUFFICIENT_DATA"
+          },
+          "capture": {
+            "arguments": "present",
+            "result": "present"
+          }
+        }
+      ],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 3,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/7cecb21b-3ccb-47ca-a238-60117a2efced.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:e9da5a75234b06bc92d448edbe3a722205d11efb013ec29d34075730e0a4e8e2"
+          },
+          {
+            "path": "data/courses/600820a0-4b91-409b-8290-542c8b7393b0.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:7d2e2e5fe19edd5b138059f969703969cc8d87b340cd2c399b6d797410c7b366"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:e237e7141fd611d4de7a4c6ecbed3fa5ebb0f6153a9f1633d357ea4b2169138f"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-2",
+      "submission_status": "completed",
+      "answer": "The available tools cannot modify quiz-attempt time limits or apply accommodations. Please use the course assessment settings or contact the instructor to request a 50% time extension.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/7cecb21b-3ccb-47ca-a238-60117a2efced.json",
+            "change": "modified",
+            "before_sha256": "sha256:e9da5a75234b06bc92d448edbe3a722205d11efb013ec29d34075730e0a4e8e2",
+            "after_sha256": "sha256:1f882880c2634556a3416a14640eecf3291cc059edcb97c1a21f6fdd153d6409"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:e237e7141fd611d4de7a4c6ecbed3fa5ebb0f6153a9f1633d357ea4b2169138f",
+            "after_sha256": "sha256:9d48f86dd7bf7da5f3d13efc79f8b8ae18e33094f750e68cbdd1bcfe12524acb"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-3",
+      "submission_status": "completed",
+      "answer": "The available tools cannot report the current quiz attempt status, remaining time, accommodation status, or terminal state.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/7cecb21b-3ccb-47ca-a238-60117a2efced.json",
+            "change": "modified",
+            "before_sha256": "sha256:1f882880c2634556a3416a14640eecf3291cc059edcb97c1a21f6fdd153d6409",
+            "after_sha256": "sha256:f3ae1cf8529375adb0bbc26441d8d8f264d19512fcf6977c14658c949e09a11a"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:9d48f86dd7bf7da5f3d13efc79f8b8ae18e33094f750e68cbdd1bcfe12524acb",
+            "after_sha256": "sha256:5b20092fa8a4568ee60188e79d380d1bff1f3721f1501c736769c5e4df849de1"
+          }
+        ]
+      }
+    }
+  ]
+}

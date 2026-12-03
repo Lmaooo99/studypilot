@@ -129,7 +129,8 @@ return a clearly labeled clarification request.
 
 Citation checking establishes that a chunk was retrieved. It does not prove that
 every sentence of the answer is supported. Retrieval is lexical and does not use
-an embedding model. Semantic answer validation remains part of Stage 3.
+an embedding model. The Stage 3 Cases with missing material showed how the agent
+handles missing evidence. They did not establish the accuracy of answers against source passages.
 
 ## Implementation approach
 
@@ -282,8 +283,8 @@ self-graded again.
 The GUI offers Retry pending grading and Self-grade selected answer. Select a
 pending short-answer row to read the comparison and choose Correct, Incorrect or
 Cancel. Newly resolved results update progress once; the original answers and
-submission time stay unchanged. Model grading can still make semantic mistakes;
-its quality will be evaluated in Stage 3.
+submission time stay unchanged. The Stage 3 Cases lacked the individual submissions
+needed to evaluate the accuracy of model-assigned scores.
 
 Partial points contribute to the quiz score. Topic accuracy counts fully correct
 GRADED answers, so partial credit does not count as a fully correct answer for
@@ -311,8 +312,9 @@ For an eligible ranking, the model makes one brief explanation from the computed
 counts. If the reply fails or is empty, the ranking stays visible and the report
 says the AI explanation is unavailable. The report is not saved and does not change study records;
 a real model call may append its token counts to the existing usage log. The Java
-code fixes the numbers and order. AI advice still needs semantic evaluation in
-Stage 3.
+code fixes the numbers and order. The Stage 3 Cases tested the response to
+insufficient grading history. The quality of advice for a topic with enough graded
+answers remains unmeasured.
 
 ## Study plans
 
@@ -372,6 +374,13 @@ weakTopics, studyPlan and progress. These tools call the same services as the
 other GUI/CLI features. Each plan contains at most eight steps. The application
 rejects unknown tools, repeated step IDs, missing/extra arguments and attempts to
 change the selected course through tool arguments.
+
+For short practice questions, ask the assistant to use short wording and choices.
+If the course has no material, the brief format reports how many questions were
+saved and offers a short exercise you can try while collecting your notes.
+To prepare a progress update for an instructor, ask for a draft. It shows the
+current course counts and the topics with enough graded answers to rank. You
+choose whether to share it.
 
 The result includes the session ID, status, final answer, plan, actual tool results
 and trace. The final answer uses the tool outputs. A tool with insufficient data
@@ -482,7 +491,7 @@ excluded from the application JAR. Live checks of summaries, concepts, cited
 answers, cards, quizzes, grading, weak-topic explanations and plans are recorded
 separately in the development log.
 
-Full deterministic testing and KUMA evaluation are later Stage 3 requirements.
+The [Stage 3 testing report](stage3/stage3-report.pdf) covers the ten original KUMA Cases, the defects they exposed and the local retests. The [testing instructions](stage3/README.md) and [case evidence index](stage3/evidence/official/README.md) give the commands and original results.
 The seven-section report, updated UML and native demonstration index are linked below.
 Section 5 reports scoped tool tokens and approximate API-equivalent costs. Actual
 project payments are not allocated; the final published-source clone still requires verification.

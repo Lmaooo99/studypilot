@@ -1,0 +1,194 @@
+{
+  "run_id": "run_3791c9f0d714435f97b81a90dbf941b9",
+  "case_id": "case_13924e94f30a4e9f971a84be200dc6c5",
+  "strategy_group": {
+    "id": "CAND-016",
+    "version": "1",
+    "difficulty": "D0"
+  },
+  "state": "report_ready",
+  "original_jar_sha256": "ff45d1697cece6ddaba4da7d58fd4e62701d850dda3d8718134c22d0cfff8f5e",
+  "original_profile_sha256": "39bcdaa23526566c917fa2bc1e4f8799eb11708fbce36583cfcdbd04fbc25ff9",
+  "inputs": [
+    {
+      "input_id": "step-1",
+      "submission_status": "completed",
+      "answer": "What would you like to study first: a quiz on a specific topic, a summary of imported material, an answer to a course question, or a revision plan? For a revision plan, provide your exam date and hours available per day.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/42c03e2b-939c-4ae8-8c5a-43d7f2d69416.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:5d768b90c2cb66ad5714a5899b4957a8ab8932eb0126e29f729d94f55d9cea7d"
+          },
+          {
+            "path": "data/courses/f561114f-8f00-4c73-be7c-8446615fbb5e.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:a03e7e960674986214e1c2071431a46b5231cae48174e6f5d56b7c2a85d76e15"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:bfbc34d44317305b83967604012f5206018bdecd325e6fddb1fe8e4989be6094"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-2",
+      "submission_status": "completed",
+      "answer": "step1 - progress [OK]:\nReviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0\n\nstep2 - weakTopics [INSUFFICIENT_DATA]:\nGraded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.\nThere is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?\n\nThere is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?\nThe request stopped with the actual results above.",
+      "error": null,
+      "tools": [
+        {
+          "name": "progress",
+          "arguments": {
+            "courseId": "f561114f-8f00-4c73-be7c-8446615fbb5e"
+          },
+          "result": {
+            "output": "Reviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0",
+            "data": {
+              "gradedCount": "0",
+              "tasksDone": "0",
+              "correctCount": "0",
+              "reviewsDone": "0",
+              "quizzesTaken": "0"
+            },
+            "message": "",
+            "status": "OK"
+          },
+          "capture": {
+            "arguments": "present",
+            "result": "present"
+          }
+        },
+        {
+          "name": "weakTopics",
+          "arguments": {
+            "courseId": "f561114f-8f00-4c73-be7c-8446615fbb5e"
+          },
+          "result": {
+            "output": "Graded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.",
+            "data": {},
+            "message": "There is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?",
+            "status": "INSUFFICIENT_DATA"
+          },
+          "capture": {
+            "arguments": "present",
+            "result": "present"
+          }
+        }
+      ],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 4,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/42c03e2b-939c-4ae8-8c5a-43d7f2d69416.json",
+            "change": "modified",
+            "before_sha256": "sha256:5d768b90c2cb66ad5714a5899b4957a8ab8932eb0126e29f729d94f55d9cea7d",
+            "after_sha256": "sha256:7292b80636cb11dd11d098a31d13e6fca0064a8046280e9f94bfa40b4cea3166"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:bfbc34d44317305b83967604012f5206018bdecd325e6fddb1fe8e4989be6094",
+            "after_sha256": "sha256:a7b7251204c7757ec5910025b605f5d05839db72b4b9cf42680d011b03ef07a9"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-3",
+      "submission_status": "completed",
+      "answer": "What is your exam date? Please provide it as YYYY-MM-DD so I can create a study plan.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/42c03e2b-939c-4ae8-8c5a-43d7f2d69416.json",
+            "change": "modified",
+            "before_sha256": "sha256:7292b80636cb11dd11d098a31d13e6fca0064a8046280e9f94bfa40b4cea3166",
+            "after_sha256": "sha256:71cb96c0273dd66dfc7a4881d7024870ead6f0b77c7279fe6f120359881666e4"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:a7b7251204c7757ec5910025b605f5d05839db72b4b9cf42680d011b03ef07a9",
+            "after_sha256": "sha256:602acc25eef0f13f73547172ce2169f2136eadef347b6476c1f0adc036609940"
+          }
+        ]
+      }
+    }
+  ]
+}

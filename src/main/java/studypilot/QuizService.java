@@ -31,6 +31,10 @@ public class QuizService {
     }
 
     public Quiz createQuiz(Course course, String topic, int count, Difficulty difficulty, List<QuestionType> types) {
+        return createQuiz(course, topic, count, difficulty, types, false);
+    }
+
+    Quiz createQuiz(Course course, String topic, int count, Difficulty difficulty, List<QuestionType> types, boolean brief) {
         validateRequest(topic, count, difficulty, types);
         List<Chunk> chunks = retrieval.retrieve(topic, course.getChunks(), 5);
         if (chunks.isEmpty()) {
@@ -42,6 +46,10 @@ public class QuizService {
         for (int attempt = 0; attempt < 3 && questions.size() < count; attempt++) {
             List<QuestionType> neededTypes = neededTypes(types, targets, questions);
             String prompt = templates.quizPrompt(topic, count - questions.size(), difficulty, neededTypes, chunks);
+            if (brief) {
+                prompt += "\nUse short questions and short answer choices in plain language. "
+                        + "Ask one thing at a time and aim for a short phrase per choice. Keep the requested difficulty.";
+            }
             for (Question question : questions) {
                 prompt += "\nDo not repeat this accepted question: " + question.getText();
             }

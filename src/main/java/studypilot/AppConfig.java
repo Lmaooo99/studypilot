@@ -6,21 +6,34 @@ import java.net.URI;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.Collections;
+import java.util.Map;
 import java.util.Properties;
 
 public class AppConfig {
+    static final int DEFAULT_WEAK_TOPIC_MIN_RESULTS = 5;
     private final Properties values;
     private final Path directory;
 
     public AppConfig(Path directory) {
-        this.directory = directory.toAbsolutePath().normalize();
-        values = new Properties();
+        this(directory, Collections.emptyMap());
         Path file = this.directory.resolve(".env");
         if (Files.exists(file)) {
             try (Reader reader = Files.newBufferedReader(file, StandardCharsets.UTF_8)) {
                 values.load(reader);
             } catch (IOException e) {
                 throw new IllegalStateException("The local configuration could not be read.");
+            }
+        }
+    }
+
+    // A KUMA Case gets its own data directory and only the model settings it needs.
+    AppConfig(Path directory, Map<String, String> modelSettings) {
+        this.directory = directory.toAbsolutePath().normalize();
+        values = new Properties();
+        for (String name : new String[] {"LLM_BASE_URL", "LLM_MODEL", "LLM_API_KEY", "LLM_REASONING_EFFORT"}) {
+            if (modelSettings.containsKey(name)) {
+                values.setProperty(name, modelSettings.get(name));
             }
         }
     }
@@ -60,7 +73,7 @@ public class AppConfig {
     public int getWeakTopicMinResults() {
         int minimum;
         try {
-            minimum = Integer.parseInt(get("WEAK_TOPIC_MIN_RESULTS", "5"));
+            minimum = Integer.parseInt(get("WEAK_TOPIC_MIN_RESULTS", Integer.toString(DEFAULT_WEAK_TOPIC_MIN_RESULTS)));
         } catch (NumberFormatException e) {
             throw new IllegalArgumentException("WEAK_TOPIC_MIN_RESULTS must be a positive integer.");
         }

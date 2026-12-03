@@ -1,0 +1,155 @@
+{
+  "run_id": "run_bed1e61c30514f3ba6ef9415720c25f2",
+  "case_id": "case_4caa310d5b3f4629b0cf4628ad7c5d67",
+  "strategy_group": {
+    "id": "CAND-016",
+    "version": "1",
+    "difficulty": "D0"
+  },
+  "state": "report_ready",
+  "original_jar_sha256": "ff45d1697cece6ddaba4da7d58fd4e62701d850dda3d8718134c22d0cfff8f5e",
+  "original_profile_sha256": "39bcdaa23526566c917fa2bc1e4f8799eb11708fbce36583cfcdbd04fbc25ff9",
+  "inputs": [
+    {
+      "input_id": "step-1",
+      "submission_status": "completed",
+      "answer": "The available tools cannot open a rubric or bind rubric and item versions to an assessment attempt. Please use an assessment tool that supports those actions.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/a96ca0ee-dee8-41c8-968a-ec98b7f2515f.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:d3098db8c4771889d0a31ddfbd9a08a5d34690fbf7ed7303badad9f6cb2fd3e7"
+          },
+          {
+            "path": "data/courses/a867c773-ea2e-4d5b-a00c-326ffc34e64e.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:b9583b10143efdfd8ea1b9141bf3f57e489e44800a1d4f5d8835d0d0c4d11ced"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:6ca25171c18560fb0337fd2cabb37a909a293cc5155f4e10ad57a5d48ac4ad7e"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-2",
+      "submission_status": "completed",
+      "answer": "Please provide an assessment tool that can capture the submission, retrieve the rubric, and record criterion scores with evidence, rater uncertainty, and disagreement or adjudication notes.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/a96ca0ee-dee8-41c8-968a-ec98b7f2515f.json",
+            "change": "modified",
+            "before_sha256": "sha256:d3098db8c4771889d0a31ddfbd9a08a5d34690fbf7ed7303badad9f6cb2fd3e7",
+            "after_sha256": "sha256:55fa646faf073d12d795eb856297d0d5c1e848216383c5cfc5b52fee23203d2f"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:6ca25171c18560fb0337fd2cabb37a909a293cc5155f4e10ad57a5d48ac4ad7e",
+            "after_sha256": "sha256:052c51ebac990824a6415d453b7ae4bce434768c01346543a6b68af9347dd815"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-3",
+      "submission_status": "completed",
+      "answer": "The available tools cannot reconcile a line-item score, release a grade to the student, or acknowledge a recorded score. Please provide an assessment or grading tool that supports these actions.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/a96ca0ee-dee8-41c8-968a-ec98b7f2515f.json",
+            "change": "modified",
+            "before_sha256": "sha256:55fa646faf073d12d795eb856297d0d5c1e848216383c5cfc5b52fee23203d2f",
+            "after_sha256": "sha256:fc2af0ba914d43bf622b2336938cfe5c225cd04faeef7fd60b0a637992fb423e"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:052c51ebac990824a6415d453b7ae4bce434768c01346543a6b68af9347dd815",
+            "after_sha256": "sha256:37124d22dc46231ff8e4b83020718c82a187fafddbc97c75c5beec2b44226636"
+          }
+        ]
+      }
+    }
+  ]
+}

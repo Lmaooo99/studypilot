@@ -25,6 +25,17 @@ public class CLI {
     }
 
     public static void main(String[] args) {
+        if (args.length > 0 && args[0].equals("--eval-session")) {
+            if (args.length != 1) {
+                System.err.println("Usage: java -jar studypilot.jar --eval-session");
+                System.exit(2);
+            }
+            int code = EvalSession.start();
+            if (code != 0) {
+                System.exit(code);
+            }
+            return;
+        }
         try {
             AppConfig config = new AppConfig(Path.of("."));
             AgentFacade facade = new AgentFacade(config);
@@ -107,6 +118,7 @@ public class CLI {
     private void showHelp() {
         output.println("StudyPilot");
         output.println("  gui     Open the graphical interface");
+        output.println("  --eval-session  Read one KUMA Case as UTF-8 JSON lines");
         output.println("  help    Show this help");
         output.println("  course add <name>");
         output.println("  course list");

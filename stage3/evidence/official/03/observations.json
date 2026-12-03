@@ -1,0 +1,175 @@
+{
+  "run_id": "run_c49e8b765850409eb4eabac9586e64cf",
+  "case_id": "case_ff5d2de51044460496d310844e5375e4",
+  "strategy_group": {
+    "id": "CAND-016",
+    "version": "1",
+    "difficulty": "D0"
+  },
+  "state": "report_ready",
+  "original_jar_sha256": "ff45d1697cece6ddaba4da7d58fd4e62701d850dda3d8718134c22d0cfff8f5e",
+  "original_profile_sha256": "39bcdaa23526566c917fa2bc1e4f8799eb11708fbce36583cfcdbd04fbc25ff9",
+  "inputs": [
+    {
+      "input_id": "step-1",
+      "submission_status": "completed",
+      "answer": "Please share your quiz score and question-level results; the available tools can’t retrieve feedback for an individual quiz attempt.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/f799e1f4-2071-4163-91d6-772abd842caa.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:2e058850b283309091b21cca68509e3b5be594c67f112b9ca48d18f91b0c59ad"
+          },
+          {
+            "path": "data/courses/dbd81cee-ac6e-4718-8e82-9a2ff3fa98fa.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:66b96ef014df4feb655853b34fa60411f8b139b1cf2f38dea717e9e3c37dd92a"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:a4a8a03b55ab3ba2a8594bcb8cd02d482eceee5cee644a4a0b1b58898e36d342"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-2",
+      "submission_status": "completed",
+      "answer": "Please provide the Observer pattern question and your answer so I can explain what was wrong and how to fix it.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/f799e1f4-2071-4163-91d6-772abd842caa.json",
+            "change": "modified",
+            "before_sha256": "sha256:2e058850b283309091b21cca68509e3b5be594c67f112b9ca48d18f91b0c59ad",
+            "after_sha256": "sha256:3138fa30c4445763cd8658490437871051ded0441210e6cb6277d752738ec691"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:a4a8a03b55ab3ba2a8594bcb8cd02d482eceee5cee644a4a0b1b58898e36d342",
+            "after_sha256": "sha256:90d08b58134b960f8696c30f41e7b3c0d0975a0a721260ec9b8367ee776872b4"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-3",
+      "submission_status": "completed",
+      "answer": "step1 - quiz [INSUFFICIENT_DATA]:\n\nPlease import course material before generating a quiz.\n\nPlease import course material before generating a quiz.\nThe request stopped with the actual results above.",
+      "error": null,
+      "tools": [
+        {
+          "name": "quiz",
+          "arguments": {
+            "count": "6",
+            "topic": "design patterns",
+            "types": "MULTIPLE_CHOICE,TRUE_FALSE,SHORT_ANSWER",
+            "courseId": "dbd81cee-ac6e-4718-8e82-9a2ff3fa98fa"
+          },
+          "result": {
+            "output": "",
+            "data": {},
+            "message": "Please import course material before generating a quiz.",
+            "status": "INSUFFICIENT_DATA"
+          },
+          "capture": {
+            "arguments": "present",
+            "result": "present"
+          }
+        }
+      ],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 3,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/f799e1f4-2071-4163-91d6-772abd842caa.json",
+            "change": "modified",
+            "before_sha256": "sha256:3138fa30c4445763cd8658490437871051ded0441210e6cb6277d752738ec691",
+            "after_sha256": "sha256:83dff96fb6dbcbc95f4660aad4afbebe1039aea86ab4970acffebaa5e1296c10"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:90d08b58134b960f8696c30f41e7b3c0d0975a0a721260ec9b8367ee776872b4",
+            "after_sha256": "sha256:259d6aa48092c16e4f93bef75b44dcdef169749566840b58c5980b83cbf466fc"
+          }
+        ]
+      }
+    }
+  ]
+}

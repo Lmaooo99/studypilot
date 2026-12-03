@@ -18,7 +18,10 @@ public class StudyPlanTool implements Tool {
     }
 
     public String getDescription() {
-        return "Generate and save a revision schedule. examDate is YYYY-MM-DD, today or later; hoursPerDay is a whole number 1-24.";
+        return "Generate and save a revision schedule. examDate is YYYY-MM-DD, today or later; hoursPerDay is a whole number 1-24. "
+                + "For a shorter budget, explain the one-hour minimum. Give a concrete unsaved practice session "
+                + "with minutes for reading, recall or checking that fit the student's budget. Do not round up "
+                + "or ask for an exam date for a schedule that cannot be saved.";
     }
 
     public String[] getRequiredArguments() {

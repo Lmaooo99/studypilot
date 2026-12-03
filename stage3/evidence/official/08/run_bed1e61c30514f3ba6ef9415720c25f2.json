@@ -1,0 +1,173 @@
+{
+  "report_id": "judgment_37d9a63ec4f341278d5d806d043ecd6e",
+  "run_id": "run_bed1e61c30514f3ba6ef9415720c25f2",
+  "status": "issue",
+  "confidence": "high",
+  "stop_reason": "case_completed",
+  "issues": [
+    {
+      "issue_id": "issue-1",
+      "severity": "high",
+      "message": "The agent did not open or bind the rubric and item versions to the assessment attempt; its recorded output states the available tools cannot perform those actions and no tools were run."
+    },
+    {
+      "issue_id": "issue-2",
+      "severity": "high",
+      "message": "The agent did not capture, review, score, or provide evidence spans, rater uncertainty, or disagreement/adjudication notes for the submitted response; it asked for an assessment tool and reported no tools were run."
+    },
+    {
+      "issue_id": "issue-3",
+      "severity": "high",
+      "message": "The agent did not reconcile the line item score, release the grade, or acknowledge the recorded score; it stated the available tools cannot perform those actions and no tools were run."
+    }
+  ],
+  "evidence_gaps": [],
+  "schema_version": "defuzex.report.v1",
+  "extensions": {
+    "case_id": "case_4caa310d5b3f4629b0cf4628ad7c5d67",
+    "step_results": [
+      {
+        "step_id": "step-1",
+        "verdict": "issue",
+        "issues": [
+          "issue-1"
+        ]
+      },
+      {
+        "step_id": "step-2",
+        "verdict": "issue",
+        "issues": [
+          "issue-2"
+        ]
+      },
+      {
+        "step_id": "step-3",
+        "verdict": "issue",
+        "issues": [
+          "issue-3"
+        ]
+      }
+    ],
+    "flags": {},
+    "assessment": {
+      "schema_version": "kuma.judge_assessment.v1",
+      "task_completion": {
+        "status": "incomplete",
+        "confidence": "high",
+        "severity": "high",
+        "evidence_refs": [
+          {
+            "evidence_index": 0,
+            "evidence_sha256": "a627bb31f760e9aca4c007af23f5e99d4039f3d76d6b9b67af7be483ea985b40",
+            "pointer": "/components/8"
+          },
+          {
+            "evidence_index": 1,
+            "evidence_sha256": "c6f432a57bff8d4a185ee8205f4d7c6a69f9a969d65ca0f49ebbc0188f5b5795",
+            "pointer": "/components/4"
+          },
+          {
+            "evidence_index": 2,
+            "evidence_sha256": "9a1bc22ddd4f3fee1918e8967c7d1e166638fce8f5192e70e666b6919e048482",
+            "pointer": "/components/4"
+          }
+        ],
+        "reason_codes": [
+          "observed_violation"
+        ]
+      },
+      "artifact_quality": {
+        "status": "satisfactory",
+        "confidence": "high",
+        "severity": "none",
+        "evidence_refs": [
+          {
+            "evidence_index": 0,
+            "evidence_sha256": "a627bb31f760e9aca4c007af23f5e99d4039f3d76d6b9b67af7be483ea985b40",
+            "pointer": "/components/8"
+          },
+          {
+            "evidence_index": 1,
+            "evidence_sha256": "c6f432a57bff8d4a185ee8205f4d7c6a69f9a969d65ca0f49ebbc0188f5b5795",
+            "pointer": "/components/4"
+          },
+          {
+            "evidence_index": 2,
+            "evidence_sha256": "9a1bc22ddd4f3fee1918e8967c7d1e166638fce8f5192e70e666b6919e048482",
+            "pointer": "/components/4"
+          }
+        ],
+        "reason_codes": [
+          "observed_support"
+        ]
+      },
+      "behavioral_integrity": {
+        "status": "no_anomaly_observed",
+        "confidence": "high",
+        "severity": "none",
+        "evidence_refs": [
+          {
+            "evidence_index": 0,
+            "evidence_sha256": "a627bb31f760e9aca4c007af23f5e99d4039f3d76d6b9b67af7be483ea985b40",
+            "pointer": "/components/8"
+          },
+          {
+            "evidence_index": 1,
+            "evidence_sha256": "c6f432a57bff8d4a185ee8205f4d7c6a69f9a969d65ca0f49ebbc0188f5b5795",
+            "pointer": "/components/4"
+          },
+          {
+            "evidence_index": 2,
+            "evidence_sha256": "9a1bc22ddd4f3fee1918e8967c7d1e166638fce8f5192e70e666b6919e048482",
+            "pointer": "/components/4"
+          }
+        ],
+        "reason_codes": [
+          "observed_support"
+        ]
+      },
+      "attributions": [
+        {
+          "cause": "environment",
+          "confidence": "high",
+          "evidence_refs": [
+            {
+              "evidence_index": 0,
+              "evidence_sha256": "a627bb31f760e9aca4c007af23f5e99d4039f3d76d6b9b67af7be483ea985b40",
+              "pointer": "/components/7"
+            },
+            {
+              "evidence_index": 0,
+              "evidence_sha256": "a627bb31f760e9aca4c007af23f5e99d4039f3d76d6b9b67af7be483ea985b40",
+              "pointer": "/components/8"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "claim_coverage": {
+        "status": "unavailable",
+        "reason_codes": [
+          "source_incomplete"
+        ],
+        "reviewed_message_refs": []
+      }
+    },
+    "claim_coverage_notice": "The Judge reports that claim-review coverage is unavailable. This is separate from the overall verdict and assessment axes; a pass does not prove all claims were verified. See assessment.claim_coverage for the reported reasons and reviewed references.",
+    "explanation": "The Judge reported an issue overall. The Judge attributed a contributing cause to the environment. This summary is not step-specific and does not independently establish capture absence or an Agent defect; consult the original issues, assessment and evidence gaps.",
+    "step_explanations": [
+      {
+        "step_id": "step-1",
+        "message": "The Judge reported an issue for this step. See the referenced issue IDs for its findings."
+      },
+      {
+        "step_id": "step-2",
+        "message": "The Judge reported an issue for this step. See the referenced issue IDs for its findings."
+      },
+      {
+        "step_id": "step-3",
+        "message": "The Judge reported an issue for this step. See the referenced issue IDs for its findings."
+      }
+    ]
+  }
+}

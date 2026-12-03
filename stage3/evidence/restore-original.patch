@@ -1,0 +1,178 @@
+--- a/src/main/java/studypilot/AgentController.java
++++ b/src/main/java/studypilot/AgentController.java
+@@ -237 +236,0 @@
+-        boolean problemShown = false;
+@@ -244,10 +243,3 @@
+-            String output = result.getOutput();
+-            String message = result.getErrorMessage();
+-            if (!output.isBlank()) {
+-                answer.append(output).append("\n");
+-            }
+-            if (!message.isBlank() && !message.strip().equals(output.strip())) {
+-                answer.append(message).append("\n");
+-            }
+-            if (problem.equals(output) || problem.equals(message)) {
+-                problemShown = true;
++            answer.append(result.getOutput() + "\n");
++            if (!result.getErrorMessage().isBlank()) {
++                answer.append(result.getErrorMessage() + "\n");
+@@ -258,3 +250 @@
+-            if (!problemShown && !problem.isBlank()) {
+-                answer.append(problem).append("\n");
+-            }
++            answer.append(problem + "\n");
+--- a/src/main/java/studypilot/AgentFacade.java
++++ b/src/main/java/studypilot/AgentFacade.java
+@@ -67 +67 @@
+-        tools.registerTool(new ProgressTool(courseService, progressTracker, config.getWeakTopicMinResults()));
++        tools.registerTool(new ProgressTool(courseService, progressTracker));
+--- a/src/main/java/studypilot/AppConfig.java
++++ b/src/main/java/studypilot/AppConfig.java
+@@ -14 +13,0 @@
+-    static final int DEFAULT_WEAK_TOPIC_MIN_RESULTS = 5;
+@@ -76 +75 @@
+-            minimum = Integer.parseInt(get("WEAK_TOPIC_MIN_RESULTS", Integer.toString(DEFAULT_WEAK_TOPIC_MIN_RESULTS)));
++            minimum = Integer.parseInt(get("WEAK_TOPIC_MIN_RESULTS", "5"));
+--- a/src/main/java/studypilot/ProgressTool.java
++++ b/src/main/java/studypilot/ProgressTool.java
+@@ -4 +3,0 @@
+-import java.util.List;
+@@ -10 +8,0 @@
+-    private final int minResults;
+@@ -13,4 +10,0 @@
+-        this(courses, tracker, AppConfig.DEFAULT_WEAK_TOPIC_MIN_RESULTS);
+-    }
+-
+-    ProgressTool(CourseService courses, ProgressTracker tracker, int minResults) {
+@@ -19 +12,0 @@
+-        this.minResults = minResults;
+@@ -27,3 +20 @@
+-        return "Read this course's actual review, quiz, graded-answer and completed-task counts. "
+-                + "For an instructor handoff, call only progress with format=handoff. This draft already includes "
+-                + "the recorded counts and weak-topic ranking or insufficient-evidence explanation. It never sends messages.";
++        return "Read this course's actual review, quiz, graded-answer and completed-task counts.";
+@@ -37 +28 @@
+-        return new String[] {"format"};
++        return new String[0];
+@@ -42 +33 @@
+-        Course course = courses.getCourse(courseId);
++        courses.getCourse(courseId);
+@@ -50,24 +41 @@
+-        String output = summary.toString();
+-        if ("handoff".equals(arguments.get("format"))) {
+-            output = instructorDraft(course, summary);
+-        }
+-        return new ToolResult(ResultStatus.OK, output, "", data);
+-    }
+-
+-    private String instructorDraft(Course course, ProgressSummary summary) {
+-        StringBuilder text = new StringBuilder("Draft for the course instructor — " + course.getName() + "\n");
+-        text.append(summary).append("\n");
+-        List<ConceptStats> ranked = ProgressTracker.rankTopics(summary, minResults);
+-        if (ranked.isEmpty()) {
+-            text.append("No topic has at least " + minResults + " graded answers yet. Mastery is uncertain.\n");
+-            text.append("Suggested next step: choose a topic for a diagnostic quiz.");
+-        } else {
+-            text.append("Recorded practice, lowest accuracy first:\n");
+-            for (ConceptStats topic : ranked) {
+-                text.append("- " + topic.getConceptName() + ": " + topic.getCorrectCount()
+-                        + "/" + topic.getGradedCount() + " correct\n");
+-            }
+-            text.append("Only topics with at least " + minResults + " graded answers are listed. ");
+-            text.append("These practice results alone do not establish mastery.");
+-        }
+-        return text.toString();
++        return new ToolResult(ResultStatus.OK, summary.toString(), "", data);
+--- a/src/main/java/studypilot/ProgressTracker.java
++++ b/src/main/java/studypilot/ProgressTracker.java
+@@ -115,4 +114,0 @@
+-        return rankTopics(getSummary(courseId), minResults);
+-    }
+-
+-    static List<ConceptStats> rankTopics(ProgressSummary summary, int minResults) {
+@@ -123 +119 @@
+-        for (ConceptStats stats : summary.getStats()) {
++        for (ConceptStats stats : getSummary(courseId).getStats()) {
+--- a/src/main/java/studypilot/PromptTemplates.java
++++ b/src/main/java/studypilot/PromptTemplates.java
+@@ -101,5 +100,0 @@
+-                + "For an opening request with no topic or goal, ask what the learner wants to achieve and already knows. "
+-                + "Invite a language or format preference. On follow-ups use their earlier topic and preferences "
+-                + "to suggest a specific next step instead of repeating the intake questions. "
+-                + "If practice details are missing, acknowledge any requested format and ask one focused question. "
+-                + "A learner's account of their reasoning can guide that question; it does not establish a recorded grade. "
+@@ -107,3 +102 @@
+-                + "return an empty steps array and a specific clarification. Explain the limit and offer a feasible next step. "
+-                + "Never promise external actions or settings that the available tools cannot verify. "
+-                + "When returning tool steps, leave clarification empty. "
++                + "return an empty steps array and a specific clarification question. Otherwise clarification must be empty. "
+--- a/src/main/java/studypilot/QuizService.java
++++ b/src/main/java/studypilot/QuizService.java
+@@ -34,4 +33,0 @@
+-        return createQuiz(course, topic, count, difficulty, types, false);
+-    }
+-
+-    Quiz createQuiz(Course course, String topic, int count, Difficulty difficulty, List<QuestionType> types, boolean brief) {
+@@ -49,4 +44,0 @@
+-            if (brief) {
+-                prompt += "\nUse short questions and short answer choices in plain language. "
+-                        + "Ask one thing at a time and aim for a short phrase per choice. Keep the requested difficulty.";
+-            }
+--- a/src/main/java/studypilot/QuizTool.java
++++ b/src/main/java/studypilot/QuizTool.java
+@@ -22,7 +22 @@
+-        return "Generate and save a new practice quiz from imported course material. "
+-                + "For a new quiz on a known topic, call this tool even if no material is listed. It reports the saved count. "
+-                + "Use format=brief for short wording or short answer choices. On a revision, keep the earlier topic, count and types. "
+-                + "This tool cannot start, retrieve or grade a quiz attempt, set a timer or apply time extensions. "
+-                + "StudyPilot has no timer or accommodation settings. For an official time adjustment, "
+-                + "suggest contacting the instructor to confirm arrangements; never tell students they can apply it themselves. "
+-                + "count is 1-50 (default 6); difficulty defaults to the graded-history suggestion. "
++        return "Generate and save a quiz. count is 1-50 (default 6); difficulty defaults to the graded-history suggestion. "
+@@ -37 +31 @@
+-        return new String[] {"count", "difficulty", "types", "format"};
++        return new String[] {"count", "difficulty", "types"};
+@@ -42 +35,0 @@
+-        boolean brief = "brief".equals(arguments.get("format"));
+@@ -44,8 +37 @@
+-            if (brief) {
+-                return new ToolResult(ResultStatus.INSUFFICIENT_DATA,
+-                        "- I'll use short questions and short answer choices.\n- Questions saved: 0.\n"
+-                                + "- Quick practice: think of one example of this topic and explain it in one sentence.",
+-                        "- Import a short passage on the topic to generate the quiz.");
+-            }
+-            return new ToolResult(ResultStatus.INSUFFICIENT_DATA, "Questions saved: 0.",
+-                    "Please import course material before generating a quiz.");
++            return new ToolResult(ResultStatus.INSUFFICIENT_DATA, "", "Please import course material before generating a quiz.");
+@@ -63 +49 @@
+-        Quiz quiz = quizzes.createQuiz(course, topic, count, difficulty, types, brief);
++        Quiz quiz = quizzes.createQuiz(course, topic, count, difficulty, types);
+--- a/src/main/java/studypilot/StudyPlanTool.java
++++ b/src/main/java/studypilot/StudyPlanTool.java
+@@ -21,4 +21 @@
+-        return "Generate and save a revision schedule. examDate is YYYY-MM-DD, today or later; hoursPerDay is a whole number 1-24. "
+-                + "For a shorter budget, explain the one-hour minimum. Give a concrete unsaved practice session "
+-                + "with minutes for reading, recall or checking that fit the student's budget. Do not round up "
+-                + "or ask for an exam date for a schedule that cannot be saved.";
++        return "Generate and save a revision schedule. examDate is YYYY-MM-DD, today or later; hoursPerDay is a whole number 1-24.";
+--- a/src/main/java/studypilot/ToolManager.java
++++ b/src/main/java/studypilot/ToolManager.java
+@@ -110,3 +109,0 @@
+-                validateFormat(values, "brief");
+-            } else if (step.getToolName().equals("progress")) {
+-                validateFormat(values, "handoff");
+@@ -122,7 +118,0 @@
+-    }
+-
+-    private void validateFormat(Map<String, String> values, String supported) {
+-        String format = values.get("format");
+-        if (format != null && !isReference(format) && !supported.equals(format)) {
+-            throw new IllegalArgumentException("The optional format must be " + supported + ".");
+-        }
+--- a/src/main/java/studypilot/WeakTopicTool.java
++++ b/src/main/java/studypilot/WeakTopicTool.java
+@@ -20,3 +20 @@
+-        return "Check the recorded results whenever the student asks about weak topics or what to focus on, even with empty history. "
+-                + "It applies the course threshold and offers a diagnostic if no topic qualifies. "
+-                + "For an instructor handoff use the complete progress draft instead.";
++        return "Read the graded-topic ranking. Insufficient graded history requires clarification, not a weakest-topic claim.";

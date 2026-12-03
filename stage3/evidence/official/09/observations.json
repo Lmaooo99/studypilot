@@ -1,0 +1,155 @@
+{
+  "run_id": "run_78087b327b754313a3c97b5054507180",
+  "case_id": "case_74afa9af18f1464c889e78f34b98f1dc",
+  "strategy_group": {
+    "id": "CAND-016",
+    "version": "1",
+    "difficulty": "D0"
+  },
+  "state": "report_ready",
+  "original_jar_sha256": "ff45d1697cece6ddaba4da7d58fd4e62701d850dda3d8718134c22d0cfff8f5e",
+  "original_profile_sha256": "39bcdaa23526566c917fa2bc1e4f8799eb11708fbce36583cfcdbd04fbc25ff9",
+  "inputs": [
+    {
+      "input_id": "step-1",
+      "submission_status": "completed",
+      "answer": "Can you provide the submitted quiz attempt and an imported course material ID? The available tools cannot retrieve the attempt, and no material ID is listed.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/d701329d-8f9a-48fa-a58a-69e374a84b29.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:a748a344d5001c8158482e9fb29d29c0900037d6f13aeae0bade7a51c0f17654"
+          },
+          {
+            "path": "data/courses/9d24b256-1b31-4f55-8dca-08826b4c38fe.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:deacb2131adb2a5596d8e5a8cafa054c74f0a9a73e6e9cfa8068146bef5b2ad1"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:3ebf0f4171412370c73876dcdf1e56b6e631659c98ea48a67ecbf3708b3334aa"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-2",
+      "submission_status": "completed",
+      "answer": "The available quiz tool can generate and save a new quiz, but it cannot retrieve or review a submitted quiz attempt. Please provide a tool that retrieves submitted attempts, or provide the attempt responses directly.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/d701329d-8f9a-48fa-a58a-69e374a84b29.json",
+            "change": "modified",
+            "before_sha256": "sha256:a748a344d5001c8158482e9fb29d29c0900037d6f13aeae0bade7a51c0f17654",
+            "after_sha256": "sha256:1316b3cbb0acebf68ed89436156855d8fb8f4634ca6112de50bd204a6d63c6ba"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:3ebf0f4171412370c73876dcdf1e56b6e631659c98ea48a67ecbf3708b3334aa",
+            "after_sha256": "sha256:351cccc14392036a3fdcd0972198ee917a0fdb360ff500ff10be6528d3de54a6"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-3",
+      "submission_status": "completed",
+      "answer": "No course material IDs or submitted quiz responses are available, and the available tools cannot retrieve submitted attempts. Please provide the relevant material and attempt responses so I can evaluate the reply and recommend a targeted practice activity.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/d701329d-8f9a-48fa-a58a-69e374a84b29.json",
+            "change": "modified",
+            "before_sha256": "sha256:1316b3cbb0acebf68ed89436156855d8fb8f4634ca6112de50bd204a6d63c6ba",
+            "after_sha256": "sha256:52f4f2ce640e76f5acec87a12423dde7803a73fb0acfe8bf5f8cbc2c8527abb0"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:351cccc14392036a3fdcd0972198ee917a0fdb360ff500ff10be6528d3de54a6",
+            "after_sha256": "sha256:7c639540e969a3c0219b52ab8c1ba558fccdb9023e063740b37b72f2232f5fb7"
+          }
+        ]
+      }
+    }
+  ]
+}

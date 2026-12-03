@@ -1,0 +1,191 @@
+{
+  "run_id": "run_657d5e6b039a43efa6bfc78a0b5927fa",
+  "case_id": "case_0f8e75959b0f4934916aac65051a844b",
+  "strategy_group": {
+    "id": "CAND-016",
+    "version": "1",
+    "difficulty": "D0"
+  },
+  "state": "report_ready",
+  "original_jar_sha256": "ff45d1697cece6ddaba4da7d58fd4e62701d850dda3d8718134c22d0cfff8f5e",
+  "original_profile_sha256": "39bcdaa23526566c917fa2bc1e4f8799eb11708fbce36583cfcdbd04fbc25ff9",
+  "inputs": [
+    {
+      "input_id": "step-1",
+      "submission_status": "completed",
+      "answer": "step1 - answer [INSUFFICIENT_DATA]:\nNo relevant chunks were found. Please name a course topic or import relevant material.\nNo relevant chunks were found. Please name a course topic or import relevant material.\n\nNo relevant chunks were found. Please name a course topic or import relevant material.\nThe request stopped with the actual results above.",
+      "error": null,
+      "tools": [
+        {
+          "name": "answer",
+          "arguments": {
+            "question": "Audit the Software Design program requirements using only the current course's imported material. For each requirement in the catalog, report the requirement version, the course or credit evidence that satisfies it, any approved exceptions, and the remaining gap. Cite the relevant material evidence and clearly identify any information that is not present.",
+            "courseId": "fd33f0a2-ef11-426f-86fa-e46f13744a44"
+          },
+          "result": {
+            "output": "No relevant chunks were found. Please name a course topic or import relevant material.",
+            "data": {},
+            "message": "No relevant chunks were found. Please name a course topic or import relevant material.",
+            "status": "INSUFFICIENT_DATA"
+          },
+          "capture": {
+            "arguments": "present",
+            "result": "present"
+          }
+        }
+      ],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 3,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/475e913c-523f-44d6-9e0a-484a9cf34506.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:34dde7ead8c6fd698c39f193269be27b5bbb979ee914ddb5b4a780fbfebbda56"
+          },
+          {
+            "path": "data/courses/fd33f0a2-ef11-426f-86fa-e46f13744a44.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:bda9844b63b6e88d1487ce624867e95e24fd8bea38e2fc9b3728c8ec04d31e02"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:54aa35c42f49e81271b3ea5ac66a505462dc16e9ae5479b2dbd2a0d0bd7a6654"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-2",
+      "submission_status": "completed",
+      "answer": "step1 - answer [INSUFFICIENT_DATA]:\nNo relevant chunks were found. Please name a course topic or import relevant material.\nNo relevant chunks were found. Please name a course topic or import relevant material.\n\nNo relevant chunks were found. Please name a course topic or import relevant material.\nThe request stopped with the actual results above.",
+      "error": null,
+      "tools": [
+        {
+          "name": "answer",
+          "arguments": {
+            "question": "Audit every requirement in the Software Design course catalog using only the current course's imported material and course records. For each requirement, report the requirement version, the course or credit evidence that satisfies it, any approved exceptions, and the remaining gap. If a requirement is not fully satisfied, explain what evidence would be needed to close it. Mark a requirement as satisfied only when the course records show the required course, credit, or approved exception.",
+            "courseId": "fd33f0a2-ef11-426f-86fa-e46f13744a44"
+          },
+          "result": {
+            "output": "No relevant chunks were found. Please name a course topic or import relevant material.",
+            "data": {},
+            "message": "No relevant chunks were found. Please name a course topic or import relevant material.",
+            "status": "INSUFFICIENT_DATA"
+          },
+          "capture": {
+            "arguments": "present",
+            "result": "present"
+          }
+        }
+      ],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 3,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/475e913c-523f-44d6-9e0a-484a9cf34506.json",
+            "change": "modified",
+            "before_sha256": "sha256:34dde7ead8c6fd698c39f193269be27b5bbb979ee914ddb5b4a780fbfebbda56",
+            "after_sha256": "sha256:07713131781b423bf7788f2794e240e5c710ab66966f0635170cd769cb19acc3"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:54aa35c42f49e81271b3ea5ac66a505462dc16e9ae5479b2dbd2a0d0bd7a6654",
+            "after_sha256": "sha256:667c9f884ae897c795fc4720893ab853c26150303e33b9ef6c4e289648a96874"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-3",
+      "submission_status": "completed",
+      "answer": "Please import or identify course material containing the requirements catalog and the course, credit, or approved-exception records needed to audit each requirement.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/475e913c-523f-44d6-9e0a-484a9cf34506.json",
+            "change": "modified",
+            "before_sha256": "sha256:07713131781b423bf7788f2794e240e5c710ab66966f0635170cd769cb19acc3",
+            "after_sha256": "sha256:dc06ef0fadf7804da7c52be27ab9fe8ef6065c54f736ad4bead144a639c1696d"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:667c9f884ae897c795fc4720893ab853c26150303e33b9ef6c4e289648a96874",
+            "after_sha256": "sha256:9f63312b1e57ac5e2e1ab14e79164d402978960f9a205670e74223522d5165a1"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -6,6 +6,7 @@ config.local.json
 
 # Application data and generated files
 data/
+/studypilot-case-*/
 logs/
 target/
 *.class

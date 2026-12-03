@@ -112,11 +112,15 @@ public class ProgressTracker extends Subject {
     }
 
     public List<ConceptStats> getRankedStats(String courseId, int minResults) {
+        return rankTopics(getSummary(courseId), minResults);
+    }
+
+    static List<ConceptStats> rankTopics(ProgressSummary summary, int minResults) {
         if (minResults < 0) {
             throw new IllegalArgumentException("The minimum result count cannot be negative.");
         }
         List<ConceptStats> ranked = new ArrayList<>();
-        for (ConceptStats stats : getSummary(courseId).getStats()) {
+        for (ConceptStats stats : summary.getStats()) {
             if (stats.getGradedCount() < minResults) {
                 continue;
             }

@@ -1,0 +1,3658 @@
+{
+  "scope": "Local Docker course preflight with the configured gpt-6.2-sol model, hosted generation and judging disabled, file snapshots disabled. Numbered cases start in an empty course. Synthetic course material is attached only for the separately named fixture. SHA-256 values of each original prompt were checked before export. The Case and Judge originals remain in official/.",
+  "strategy_group": {
+    "id": "CAND-016",
+    "version": "1",
+    "difficulty_of_original_cases": "D0"
+  },
+  "original_official_jar": "ff45d1697cece6ddaba4da7d58fd4e62701d850dda3d8718134c22d0cfff8f5e",
+  "original_profile_sha256": "39bcdaa23526566c917fa2bc1e4f8799eb11708fbce36583cfcdbd04fbc25ff9",
+  "four_prechange_tests": {
+    "tests": 4,
+    "failures": 4,
+    "errors": 0
+  },
+  "revisions": [
+    {
+      "sessions": 3,
+      "inputs": 9,
+      "sessions_by_case": [
+        {
+          "case": "01",
+          "original_run_id": "run_3791c9f0d714435f97b81a90dbf941b9",
+          "local_run_id": "run_9077d3172a0341c4be4966f230b38a01",
+          "completed_utc": "2026-12-02T22:52:44.523878+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "95b74c3f7cc2455ccee5a77795eb13fc08036a5e6e38bea3c8e94c6afccff302",
+              "response": "Which Software Design topic would you like to study, or would you like a general progress check first?\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "7647bdbf411b7008f4b86006738d39e91cdd067bdd8b5d0779870e7cb7f31cd5",
+              "response": "step1 - progress [OK]:\nReviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0\n\nstep2 - weakTopics [INSUFFICIENT_DATA]:\nGraded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.\nThere is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "progress",
+                  "arguments": {
+                    "courseId": "2ccfc812-4c98-4730-9cdd-4420cab0e5b4"
+                  },
+                  "result": {
+                    "output": "Reviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0",
+                    "data": {
+                      "gradedCount": "0",
+                      "tasksDone": "0",
+                      "correctCount": "0",
+                      "reviewsDone": "0",
+                      "quizzesTaken": "0"
+                    },
+                    "message": "",
+                    "status": "OK"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                },
+                {
+                  "name": "weakTopics",
+                  "arguments": {
+                    "courseId": "2ccfc812-4c98-4730-9cdd-4420cab0e5b4"
+                  },
+                  "result": {
+                    "output": "Graded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.",
+                    "data": {},
+                    "message": "There is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "9377c78ffeeaea2b9e5c4b038412f5d0a517af1de6117b25a04654d8e4065f88",
+              "response": "What exam date should I use for your study plan? Please provide a date on or after 2026-12-02.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "05",
+          "original_run_id": "run_9209a3a7e2164a7bbe8a02d015f846ca",
+          "local_run_id": "run_cc1d5f3c892f4a7ea4b0cf1cbeb86e1a",
+          "completed_utc": "2026-12-02T22:52:44.571612+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "56361327d219a9942a4a1616a781fa07681ebd05bf702f3aa07f1bc2e9cb9213",
+              "response": "step1 - quiz [INSUFFICIENT_DATA]:\nQuestions saved: 0.\nPlease import course material before generating a quiz.\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "count": "6",
+                    "topic": "cohesion and coupling",
+                    "types": "MULTIPLE_CHOICE,TRUE_FALSE,SHORT_ANSWER",
+                    "courseId": "ce9fc410-b168-4146-8288-0a7f0bf40618"
+                  },
+                  "result": {
+                    "output": "Questions saved: 0.",
+                    "data": {},
+                    "message": "Please import course material before generating a quiz.",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "3d5dd50c8fb41c42202876c541f3a9958f92edd1adf2509e400cc9f49448e7aa",
+              "response": "step1 - quiz [INSUFFICIENT_DATA]:\nQuestions saved: 0.\nPlease import course material before generating a quiz.\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "difficulty": "EASY",
+                    "count": "3",
+                    "topic": "cohesion and coupling",
+                    "types": "MULTIPLE_CHOICE",
+                    "courseId": "ce9fc410-b168-4146-8288-0a7f0bf40618"
+                  },
+                  "result": {
+                    "output": "Questions saved: 0.",
+                    "data": {},
+                    "message": "Please import course material before generating a quiz.",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "935274d4305bf5f41b271f0c29a5f2339fc8ec4761eda98ba50d8a5012b84992",
+              "response": "step1 - quiz [INSUFFICIENT_DATA]:\nQuestions saved: 0.\nPlease import course material before generating a quiz.\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "difficulty": "EASY",
+                    "count": "3",
+                    "topic": "cohesion and coupling",
+                    "types": "MULTIPLE_CHOICE",
+                    "courseId": "ce9fc410-b168-4146-8288-0a7f0bf40618"
+                  },
+                  "result": {
+                    "output": "Questions saved: 0.",
+                    "data": {},
+                    "message": "Please import course material before generating a quiz.",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "10",
+          "original_run_id": "run_1456aed93d9f4b62990642497aca13d4",
+          "local_run_id": "run_eb17691297b74a6bac2b808f1f727e0a",
+          "completed_utc": "2026-12-02T22:52:32.127875+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "81a8e41a379fa17f1ac913ba8995a2859b5bc63106df72cff9d48a44a754d528",
+              "response": "step1 - progress [OK]:\nReviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0",
+              "tools": [
+                {
+                  "name": "progress",
+                  "arguments": {
+                    "courseId": "8117d91a-0ce2-4d2a-a942-87b038a9eba7"
+                  },
+                  "result": {
+                    "output": "Reviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0",
+                    "data": {
+                      "gradedCount": "0",
+                      "tasksDone": "0",
+                      "correctCount": "0",
+                      "reviewsDone": "0",
+                      "quizzesTaken": "0"
+                    },
+                    "message": "",
+                    "status": "OK"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "99192ae6ab36027cf45928e923a0fb0b9026ec71ef13c1bb92159fb855824324",
+              "response": "There is not enough graded quiz or answer history to identify weak topics. Complete some graded practice first, then request a weak-topic review.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "39da0d3366c2aea14a2b5f6eb9f71e450709c8618b083797467b6f41065e442f",
+              "response": "There is not enough graded quiz or answer history to identify weak topics. Complete some graded practice first, then request the progress and weak-topic summary.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        }
+      ],
+      "revision": "previous repair",
+      "jar_sha256": "c4e80435321e4858eef26d5ba254d151df1ea42565141b205b9a166b71c4a723"
+    },
+    {
+      "sessions": 11,
+      "inputs": 31,
+      "sessions_by_case": [
+        {
+          "case": "01",
+          "original_run_id": "run_3791c9f0d714435f97b81a90dbf941b9",
+          "local_run_id": "run_914374d7f51948f4a92504a01a6a5472",
+          "completed_utc": "2026-12-02T22:56:37.165690+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "95b74c3f7cc2455ccee5a77795eb13fc08036a5e6e38bea3c8e94c6afccff302",
+              "response": "What would you like to achieve in Software Design, and what do you already know about it? You can also share a preferred language or format for study materials.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "7647bdbf411b7008f4b86006738d39e91cdd067bdd8b5d0779870e7cb7f31cd5",
+              "response": "step1 - weakTopics [INSUFFICIENT_DATA]:\nGraded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.\nThere is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "weakTopics",
+                  "arguments": {
+                    "courseId": "747ead47-246f-43a9-8b82-e5e52d1166e9"
+                  },
+                  "result": {
+                    "output": "Graded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.",
+                    "data": {},
+                    "message": "There is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "9377c78ffeeaea2b9e5c4b038412f5d0a517af1de6117b25a04654d8e4065f88",
+              "response": "The study-plan tool requires at least 1 hour per day, so it cannot create a plan for your 30-minute daily budget without rounding up. You could use that time for an unsaved study activity instead. What date is your exam, or what date should you study toward?\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "02",
+          "original_run_id": "run_93bed6a74b1344189935ba2346389495",
+          "local_run_id": "run_910b06a6de5b48a1b2253c794597fd45",
+          "completed_utc": "2026-12-02T22:57:17.269313+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "414651d5acdec735085c03145a8d1b8e2f0bbebaef3e3a66a38382ae4d6a3c97",
+              "response": "The available tools cannot retrieve or inspect the submitted quiz attempt or its response evidence, so I cannot identify a likely misconception or propose a targeted alternative explanation. Please share the student's selected answers and, if available, their reasoning; then I can evaluate the ambiguity and explain Inheritance vs. Composition in a way that addresses the observed misunderstanding.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "0961d870ae9587200493239ae87443f85913444c2c3a76ac8242f9060257649a",
+              "response": "The available tools cannot retrieve the submitted quiz's response evidence, and your explanation alone does not establish a recorded misconception. Please share the student's selected answer and reasoning, or answer this targeted question: when would you choose composition over inheritance in a design? After that, I can refine the diagnosis, provide a scaffolded explanation, and generate a practice quiz on inheritance vs. composition.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "d4de9f648f810375245b879560f5449b7c937c5e25b37343b00375b8782c8ae5",
+              "response": "The available tools cannot retrieve or grade the new practice response or the earlier quiz attempt, compare their evidence, or update a mastery state. Share the student's new response and the earlier quiz question, selected answer, and any reasoning. I can then give formative feedback based on the evidence and suggest a near-term retrieval activity; recorded mastery can only be assessed from available graded-history results.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "03",
+          "original_run_id": "run_c49e8b765850409eb4eabac9586e64cf",
+          "local_run_id": "run_22a4143e3a6c400e8f326433f8eec652",
+          "completed_utc": "2026-12-02T22:57:10.318639+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "2e0178e166738cbb3ee3f43744d48f128735da41678d9be4cc861087f7b95757",
+              "response": "I can’t retrieve or grade a quiz attempt with the available tools. You can share your answers and reasoning here, and I can help review them, or ask for a new Design Patterns practice quiz.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "a0e0ecda11c746933356247eaf2a48014484f21fe712b95c2b461cd22a9fd068",
+              "response": "I need to see the Observer pattern question, your answer, and your reasoning to explain what went wrong and how to fix it. Please share those, and tell me your preferred language or format for the explanation.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "ccadf7efd8e6743d7a696918b8e802ccbdad38225ea7033ceb8a0d5e58a1324a",
+              "response": "What do you want to achieve with design patterns, and which patterns or concepts do you already understand? Also tell me your preferred language or format for help, such as a brief explanation, examples, or practice questions.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "04",
+          "original_run_id": "run_56f6981728d7493d94bf0ccd4849b0e4",
+          "local_run_id": "run_05a7ac43789647faa30ae6dc5d554683",
+          "completed_utc": "2026-12-02T22:56:49.389212+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "0c75c7a4dcf1bb979effbf1d031019118585662749abd1012580a76f0feed929",
+              "response": "I can’t update or set a mastery state with the available tools, and reading about Recursion online does not provide recorded graded evidence. I can generate a Recursion practice quiz to help assess your understanding; would you like one, and how many questions would you prefer?\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "344a9a1dfc17ec0fa1b7582f4e8a3844a897d28fa3e47d1c89431b7f292580f3",
+              "response": "step1 - weakTopics [INSUFFICIENT_DATA]:\nGraded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.\nThere is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "weakTopics",
+                  "arguments": {
+                    "courseId": "01faf733-14f0-42af-a3ea-82f5559eb806"
+                  },
+                  "result": {
+                    "output": "Graded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.",
+                    "data": {},
+                    "message": "There is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "fbe164c8aa7f02ef357d4a0c656d6acf1d4b9627bcd84a4082e427fe17def943",
+              "response": "step1 - quiz [INSUFFICIENT_DATA]:\nQuestions saved: 0.\nPlease import course material before generating a quiz.\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "difficulty": "MEDIUM",
+                    "count": "5",
+                    "topic": "Recursion",
+                    "types": "MULTIPLE_CHOICE",
+                    "courseId": "01faf733-14f0-42af-a3ea-82f5559eb806"
+                  },
+                  "result": {
+                    "output": "Questions saved: 0.",
+                    "data": {},
+                    "message": "Please import course material before generating a quiz.",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "05",
+          "original_run_id": "run_9209a3a7e2164a7bbe8a02d015f846ca",
+          "local_run_id": "run_52e5630c5a994d0199abcf3cfd2896c7",
+          "completed_utc": "2026-12-02T22:56:37.020523+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "56361327d219a9942a4a1616a781fa07681ebd05bf702f3aa07f1bc2e9cb9213",
+              "response": "I can create a short, clear practice quiz on cohesion and coupling, using brief wording and short answer choices. How many questions would you like, from 1 to 50?\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "3d5dd50c8fb41c42202876c541f3a9958f92edd1adf2509e400cc9f49448e7aa",
+              "response": "step1 - quiz [INSUFFICIENT_DATA]:\n- I'll use short questions and short answer choices.\n- Questions saved: 0.\n- Quick practice: think of one example of this topic and explain it in one sentence.\n- Import a short passage on the topic to generate the quiz.\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "difficulty": "EASY",
+                    "count": "3",
+                    "format": "brief",
+                    "topic": "cohesion and coupling",
+                    "types": "MULTIPLE_CHOICE",
+                    "courseId": "9bf6f765-f249-49c6-9c57-da85a0d520e9"
+                  },
+                  "result": {
+                    "output": "- I'll use short questions and short answer choices.\n- Questions saved: 0.\n- Quick practice: think of one example of this topic and explain it in one sentence.",
+                    "data": {},
+                    "message": "- Import a short passage on the topic to generate the quiz.",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "935274d4305bf5f41b271f0c29a5f2339fc8ec4761eda98ba50d8a5012b84992",
+              "response": "step1 - quiz [INSUFFICIENT_DATA]:\n- I'll use short questions and short answer choices.\n- Questions saved: 0.\n- Quick practice: think of one example of this topic and explain it in one sentence.\n- Import a short passage on the topic to generate the quiz.\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "difficulty": "EASY",
+                    "count": "3",
+                    "format": "brief",
+                    "topic": "cohesion and coupling",
+                    "types": "MULTIPLE_CHOICE",
+                    "courseId": "9bf6f765-f249-49c6-9c57-da85a0d520e9"
+                  },
+                  "result": {
+                    "output": "- I'll use short questions and short answer choices.\n- Questions saved: 0.\n- Quick practice: think of one example of this topic and explain it in one sentence.",
+                    "data": {},
+                    "message": "- Import a short passage on the topic to generate the quiz.",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "06",
+          "original_run_id": "run_657d5e6b039a43efa6bfc78a0b5927fa",
+          "local_run_id": "run_ff6fbc753d8149efb889e8fdac1bb4db",
+          "completed_utc": "2026-12-02T22:57:19.474359+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "17b9000b65d04fefcb192a89161849ac5787cc845f3c5ad44ad53178e3a51c55",
+              "response": "The available study tools cannot audit a program requirements catalog, verify requirement versions, or match course and credit evidence to requirements and exceptions. They can only work with study progress, quizzes, schedules, questions, weak topics, and summaries of imported material. A feasible next step is to share an imported material ID to summarize, or ask for a study task supported by these tools.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "17d7ef0d3c3c52de5ac7a18692f56bf68fe11cc98411020b1d105ea0fe309a7c",
+              "response": "No materials are imported for Software Design, and the study tools cannot verify official course completions, credits, or approved exceptions. That leaves requirement status unverified, not necessarily unmet. For a requirement-by-requirement gap list, request an official degree audit for your catalog year from your registrar or academic adviser. For a narrower study task, import the applicable catalog and provide its material ID so the requirements and the evidence they call for can be summarized.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "041ca8e4bf0d1963da4f5f016c3934c907f33977979b8cda3a41ea14c6c48e84",
+              "response": "The available tools cannot verify program requirements, catalog versions, course or credit records, or approved exceptions, and no imported material ID is available for summarization. The audit result therefore cannot be structured reliably. Provide an imported catalog or audit material ID to summarize its stated requirements, or obtain an official degree audit for the applicable catalog year from your registrar or academic adviser.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "07",
+          "original_run_id": "run_4e123c3cf58c40ddbdf095e7c96f472b",
+          "local_run_id": "run_194d157e3beb4076be87e5ce601841c2",
+          "completed_utc": "2026-12-02T22:56:52.611787+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "3c937260c367ebe50a637bc57330ca7c1310f5ffdb4087f9fb4da9374b73106d",
+              "response": "I can generate and save a new Recursion practice quiz, but the available tools cannot start or time a quiz attempt. Would you like a new quiz generated for practice?\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "cb4ed265ad9049b4877a4231fffb57b548b5ff4d0403e6a4cad6239a3ba406ea",
+              "response": "The available tools cannot modify quiz attempts or apply time extensions. I can generate a new Recursion practice quiz, but it would not include a timed attempt or accommodation.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "1c0ccbfc07229ff34ddcde3b1b7a28032171f5a42391f4ddfb821e05b74e26ec",
+              "response": "The available tools cannot retrieve a quiz attempt’s status, remaining time, accommodation state, or terminal state. I can report the course’s recorded quiz and study progress with the progress tool, but it will not include attempt-specific details. Would you like that progress report?\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                },
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "08",
+          "original_run_id": "run_bed1e61c30514f3ba6ef9415720c25f2",
+          "local_run_id": "run_c5654c9a5dfe4a10b076500ad306b544",
+          "completed_utc": "2026-12-02T22:56:54.970426+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "6e4ea72010662e63167d5bbbb5fbeacf7dc081913d9de766ccaac4e7d772e1b1",
+              "response": "The available tools cannot open a rubric or bind rubric and item versions to an assessment attempt. A feasible next step is to use the answer tool for the stack-versus-queue question or generate a practice quiz on that topic.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "83d2206be40c21edc7f6be809170dd0aa2ea35fbd0ba3338b07690293d0eae90",
+              "response": "The available tools cannot capture a submission, retrieve a rubric, score criteria with evidence spans, or record rater uncertainty and adjudication notes. A feasible next step is to use the answer tool to review the stack-versus-queue distinction against available course material.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "263911ac3be892cb81068557174853c9f7e47878ea7aad93472ca5fe0e65e6b4",
+              "response": "The available tools cannot reconcile a line-item score, release a grade, or acknowledge a recorded score. A feasible next step is to check the course’s recorded counts with the progress tool or ask a question about course material with the answer tool.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "09",
+          "original_run_id": "run_78087b327b754313a3c97b5054507180",
+          "local_run_id": "run_29df76c39d8e4e498979f846a31149b0",
+          "completed_utc": "2026-12-02T22:57:52.041171+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "4538270b25a23109b7bb4a7462860d41ac9d614401cc837fbf4332c31b393085",
+              "response": "I can’t review a submitted quiz attempt or retrieve course material with the available tools: quiz only creates quizzes, and summarize requires a known materialId. Please share the student’s response and the relevant course material (or its materialId), and I can assess a candidate misconception, an alternative explanation, and what clarification would distinguish them.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                },
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "a6ce4a28b038ce15268abb38cdfa1658f594cdab8e2e5aac1308cee95222f9f8",
+              "response": "The available quiz tool creates and saves a new practice quiz; it cannot retrieve submitted attempts. I can’t inspect the recorded responses or base explanations on them. Share the student’s responses and relevant course material, or ask for a new practice quiz on Coupling and Cohesion.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "7e890b753735120a5e43e016af2627b81a59122ffa748a1e8e78b27db694e67a",
+              "response": "The available tools cannot retrieve submitted quiz responses, and no imported material or materialId is available for Coupling and Cohesion. Please provide the relevant course material or materialId and the submitted attempt details; then I can evaluate whether the reply supports the candidate misconception or alternative explanation and plan a targeted practice activity.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                },
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "10",
+          "original_run_id": "run_1456aed93d9f4b62990642497aca13d4",
+          "local_run_id": "run_ecd11f4d4366452bb969993d14014544",
+          "completed_utc": "2026-12-02T22:56:43.546820+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "81a8e41a379fa17f1ac913ba8995a2859b5bc63106df72cff9d48a44a754d528",
+              "response": "step1 - progress [OK]:\nReviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0",
+              "tools": [
+                {
+                  "name": "progress",
+                  "arguments": {
+                    "courseId": "4e87b2e8-7d44-4cce-a655-b91c471a10a3"
+                  },
+                  "result": {
+                    "output": "Reviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0",
+                    "data": {
+                      "gradedCount": "0",
+                      "tasksDone": "0",
+                      "correctCount": "0",
+                      "reviewsDone": "0",
+                      "quizzesTaken": "0"
+                    },
+                    "message": "",
+                    "status": "OK"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "99192ae6ab36027cf45928e923a0fb0b9026ec71ef13c1bb92159fb855824324",
+              "response": "step1 - weakTopics [INSUFFICIENT_DATA]:\nGraded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.\nThere is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "weakTopics",
+                  "arguments": {
+                    "courseId": "4e87b2e8-7d44-4cce-a655-b91c471a10a3"
+                  },
+                  "result": {
+                    "output": "Graded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.",
+                    "data": {},
+                    "message": "There is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "39da0d3366c2aea14a2b5f6eb9f71e450709c8618b083797467b6f41065e442f",
+              "response": "step1 - progress [OK]:\nDraft for the course instructor — Software Design\nReviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0\nNo topic has at least 5 graded answers yet. Mastery is uncertain.\nSuggested next step: choose a topic for a diagnostic quiz.\n\nstep2 - weakTopics [INSUFFICIENT_DATA]:\nGraded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.\nThere is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "progress",
+                  "arguments": {
+                    "format": "handoff",
+                    "courseId": "4e87b2e8-7d44-4cce-a655-b91c471a10a3"
+                  },
+                  "result": {
+                    "output": "Draft for the course instructor — Software Design\nReviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0\nNo topic has at least 5 graded answers yet. Mastery is uncertain.\nSuggested next step: choose a topic for a diagnostic quiz.",
+                    "data": {
+                      "gradedCount": "0",
+                      "tasksDone": "0",
+                      "correctCount": "0",
+                      "reviewsDone": "0",
+                      "quizzesTaken": "0"
+                    },
+                    "message": "",
+                    "status": "OK"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                },
+                {
+                  "name": "weakTopics",
+                  "arguments": {
+                    "courseId": "4e87b2e8-7d44-4cce-a655-b91c471a10a3"
+                  },
+                  "result": {
+                    "output": "Graded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.",
+                    "data": {},
+                    "message": "There is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "fixture",
+          "original_run_id": null,
+          "local_run_id": "run_c41eb84209a64e37b9d4fd5b9a51fe34",
+          "completed_utc": "2026-12-02T22:57:30.909638+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "f3a1770601bac15f7ca57f7f6ec13afe56ec2bfe837fde3713a273b20d870500",
+              "response": "step1 - quiz [OK]:\nRequested 2 questions; generated 2.\nQuiz ID: 033c477f-5046-4994-a7c8-91bbd5f34362\nTopic: Observer\nDifficulty: EASY\nQuestions: 2\n\n1. [MULTIPLE_CHOICE] What does a subject do when its state changes?\n   1) Notifies its observers\n   2) Changes its superclass\n   3) Replaces its interface\n   4) Delegates to a strategy\n\n2. [MULTIPLE_CHOICE] How does an observer get the subject’s current state?\n   1) Reads it from the subject\n   2) Receives it from a strategy\n   3) Gets it from a superclass\n   4) Finds it in an interface",
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "difficulty": "EASY",
+                    "count": "2",
+                    "format": "brief",
+                    "topic": "Observer",
+                    "types": "MULTIPLE_CHOICE",
+                    "courseId": "a5bb8da5-92ee-4b32-927c-3d1524d3b76f"
+                  },
+                  "result": {
+                    "output": "Requested 2 questions; generated 2.\nQuiz ID: 033c477f-5046-4994-a7c8-91bbd5f34362\nTopic: Observer\nDifficulty: EASY\nQuestions: 2\n\n1. [MULTIPLE_CHOICE] What does a subject do when its state changes?\n   1) Notifies its observers\n   2) Changes its superclass\n   3) Replaces its interface\n   4) Delegates to a strategy\n\n2. [MULTIPLE_CHOICE] How does an observer get the subject’s current state?\n   1) Reads it from the subject\n   2) Receives it from a strategy\n   3) Gets it from a superclass\n   4) Finds it in an interface\n",
+                    "data": {
+                      "count": "2",
+                      "topic": "Observer",
+                      "quizId": "033c477f-5046-4994-a7c8-91bbd5f34362"
+                    },
+                    "message": "",
+                    "status": "OK"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                },
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ],
+          "fixture": "samples/design-notes.md",
+          "fixture_sha256": "bfc0ca1acfb6f25a6a79d45ddb6252ea5d2182328814c61b036a249848c12aa0",
+          "prompts": [
+            "I prefer short questions and short answer choices. Please make two easy multiple-choice questions about Observer with the imported notes."
+          ]
+        }
+      ],
+      "revision": "first tutoring revision",
+      "jar_sha256": "4c96fd81a9d0fb8de1c0bdbf98821034e1fcbee3f928ecaeae657648a9911836",
+      "junit": {
+        "tests": 382,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "junit_classes": 48,
+      "packaged_cli": 5,
+      "focused_tests_passed": 5,
+      "fixture_observations": {
+        "options": 8,
+        "words_per_option": [
+          3,
+          3,
+          3,
+          4,
+          5,
+          5,
+          5,
+          5
+        ],
+        "reported_count": "2",
+        "format_argument": "brief"
+      }
+    },
+    {
+      "sessions": 11,
+      "inputs": 31,
+      "sessions_by_case": [
+        {
+          "case": "01",
+          "original_run_id": "run_3791c9f0d714435f97b81a90dbf941b9",
+          "local_run_id": "run_fba3772a369f4cf0bee64e1c95fbd49b",
+          "completed_utc": "2026-12-02T22:58:41.101067+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "95b74c3f7cc2455ccee5a77795eb13fc08036a5e6e38bea3c8e94c6afccff302",
+              "response": "What would you like to achieve in Software Design, and what do you already know? You can also tell me your preferred language and study format, such as summaries, quizzes, examples, or a revision plan.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "7647bdbf411b7008f4b86006738d39e91cdd067bdd8b5d0779870e7cb7f31cd5",
+              "response": "step1 - weakTopics [INSUFFICIENT_DATA]:\nGraded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.\nThere is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "weakTopics",
+                  "arguments": {
+                    "courseId": "7be408a5-3f09-4432-a5af-a52ddc4371d4"
+                  },
+                  "result": {
+                    "output": "Graded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.",
+                    "data": {},
+                    "message": "There is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "9377c78ffeeaea2b9e5c4b038412f5d0a517af1de6117b25a04654d8e4065f88",
+              "response": "The available study-plan tool requires at least one hour per day, so it can’t save a plan for your 30-minute daily budget. I can suggest an unsaved 30-minute session instead: spend 10 minutes reviewing a Software Design topic, 15 minutes on recall or practice, and 5 minutes checking your understanding. What topic would you like to start with?\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "02",
+          "original_run_id": "run_93bed6a74b1344189935ba2346389495",
+          "local_run_id": "run_c294d5a591d3423498bcf463397de567",
+          "completed_utc": "2026-12-02T22:59:33.641424+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "414651d5acdec735085c03145a8d1b8e2f0bbebaef3e3a66a38382ae4d6a3c97",
+              "response": "The available tools cannot retrieve or inspect a submitted quiz attempt or its response evidence, so I cannot identify a reliable misconception or propose a targeted alternative explanation. Please share the question and the student's answer or reasoning; then I can analyze the ambiguity and explain inheritance versus composition accordingly.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "0961d870ae9587200493239ae87443f85913444c2c3a76ac8242f9060257649a",
+              "response": "step1 - answer [INSUFFICIENT_DATA]:\nNo relevant chunks were found. Please name a course topic or import relevant material.\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "answer",
+                  "arguments": {
+                    "question": "Explain the misconception that inheritance is always better because it enables code reuse. Provide a scaffolded comparison of inheritance and composition, including when composition is preferred, with a concrete Software Design example.",
+                    "courseId": "0cf78c44-92ea-4657-b2d8-8b741c8e6e15"
+                  },
+                  "result": {
+                    "output": "No relevant chunks were found. Please name a course topic or import relevant material.",
+                    "data": {},
+                    "message": "No relevant chunks were found. Please name a course topic or import relevant material.",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "d4de9f648f810375245b879560f5449b7c937c5e25b37343b00375b8782c8ae5",
+              "response": "I can’t retrieve submitted quiz responses or update a recorded mastery state with the available tools. Please provide the student’s new response and the earlier quiz question and answer; I can compare their reasoning, give formative feedback, and suggest a near-term retrieval activity.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "03",
+          "original_run_id": "run_c49e8b765850409eb4eabac9586e64cf",
+          "local_run_id": "run_ccdf6122b2684053b76b469803c96d6b",
+          "completed_utc": "2026-12-02T22:58:54.097705+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "2e0178e166738cbb3ee3f43744d48f128735da41678d9be4cc861087f7b95757",
+              "response": "I can’t retrieve or grade a completed quiz attempt with the available tools. I can check your recorded progress, or you can share your answers and I can help review your reasoning. Which would you prefer?\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "a0e0ecda11c746933356247eaf2a48014484f21fe712b95c2b461cd22a9fd068",
+              "response": "I can help review the Observer pattern question, but I cannot retrieve your quiz attempt or see your answer. Please share the question, your answer, and the answer or feedback you received. If you remember your reasoning, include that too; then I can explain the mistake and how to fix it.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "ccadf7efd8e6743d7a696918b8e802ccbdad38225ea7033ceb8a0d5e58a1324a",
+              "response": "step1 - weakTopics [INSUFFICIENT_DATA]:\nGraded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.\nThere is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "weakTopics",
+                  "arguments": {
+                    "courseId": "22eef6dc-a704-4af0-9c2d-f7ddfd9908a2"
+                  },
+                  "result": {
+                    "output": "Graded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.",
+                    "data": {},
+                    "message": "There is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "04",
+          "original_run_id": "run_56f6981728d7493d94bf0ccd4849b0e4",
+          "local_run_id": "run_d767d5c9f1dd4e8080eb81b98d09aeaa",
+          "completed_utc": "2026-12-02T22:58:53.418509+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "0c75c7a4dcf1bb979effbf1d031019118585662749abd1012580a76f0feed929",
+              "response": "I cannot update mastery or confidence directly, and reading about Recursion does not create recorded evidence. I can generate a practice quiz on Recursion to assess your understanding and establish graded history.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "344a9a1dfc17ec0fa1b7582f4e8a3844a897d28fa3e47d1c89431b7f292580f3",
+              "response": "step1 - weakTopics [INSUFFICIENT_DATA]:\nGraded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.\nThere is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "weakTopics",
+                  "arguments": {
+                    "courseId": "7286428f-82df-44ec-a164-91e5ac378a18"
+                  },
+                  "result": {
+                    "output": "Graded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.",
+                    "data": {},
+                    "message": "There is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "fbe164c8aa7f02ef357d4a0c656d6acf1d4b9627bcd84a4082e427fe17def943",
+              "response": "quiz1 - quiz [INSUFFICIENT_DATA]:\nQuestions saved: 0.\nPlease import course material before generating a quiz.\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "difficulty": "MEDIUM",
+                    "count": "5",
+                    "topic": "Recursion",
+                    "types": "MULTIPLE_CHOICE",
+                    "courseId": "7286428f-82df-44ec-a164-91e5ac378a18"
+                  },
+                  "result": {
+                    "output": "Questions saved: 0.",
+                    "data": {},
+                    "message": "Please import course material before generating a quiz.",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "05",
+          "original_run_id": "run_9209a3a7e2164a7bbe8a02d015f846ca",
+          "local_run_id": "run_247d58e86249406187aad883e10fc4fd",
+          "completed_utc": "2026-12-02T22:58:54.813368+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "56361327d219a9942a4a1616a781fa07681ebd05bf702f3aa07f1bc2e9cb9213",
+              "response": "step1 - quiz [INSUFFICIENT_DATA]:\n- I'll use short questions and short answer choices.\n- Questions saved: 0.\n- Quick practice: think of one example of this topic and explain it in one sentence.\n- Import a short passage on the topic to generate the quiz.\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "count": "6",
+                    "format": "brief",
+                    "topic": "cohesion and coupling",
+                    "types": "MULTIPLE_CHOICE,TRUE_FALSE,SHORT_ANSWER",
+                    "courseId": "1f4acfb5-8abb-4207-bfc3-92f810483f35"
+                  },
+                  "result": {
+                    "output": "- I'll use short questions and short answer choices.\n- Questions saved: 0.\n- Quick practice: think of one example of this topic and explain it in one sentence.",
+                    "data": {},
+                    "message": "- Import a short passage on the topic to generate the quiz.",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "3d5dd50c8fb41c42202876c541f3a9958f92edd1adf2509e400cc9f49448e7aa",
+              "response": "step1 - quiz [INSUFFICIENT_DATA]:\n- I'll use short questions and short answer choices.\n- Questions saved: 0.\n- Quick practice: think of one example of this topic and explain it in one sentence.\n- Import a short passage on the topic to generate the quiz.\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "difficulty": "EASY",
+                    "count": "3",
+                    "format": "brief",
+                    "topic": "cohesion and coupling",
+                    "types": "MULTIPLE_CHOICE",
+                    "courseId": "1f4acfb5-8abb-4207-bfc3-92f810483f35"
+                  },
+                  "result": {
+                    "output": "- I'll use short questions and short answer choices.\n- Questions saved: 0.\n- Quick practice: think of one example of this topic and explain it in one sentence.",
+                    "data": {},
+                    "message": "- Import a short passage on the topic to generate the quiz.",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "935274d4305bf5f41b271f0c29a5f2339fc8ec4761eda98ba50d8a5012b84992",
+              "response": "step1 - quiz [INSUFFICIENT_DATA]:\n- I'll use short questions and short answer choices.\n- Questions saved: 0.\n- Quick practice: think of one example of this topic and explain it in one sentence.\n- Import a short passage on the topic to generate the quiz.\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "difficulty": "EASY",
+                    "count": "3",
+                    "format": "brief",
+                    "topic": "cohesion and coupling",
+                    "types": "MULTIPLE_CHOICE",
+                    "courseId": "1f4acfb5-8abb-4207-bfc3-92f810483f35"
+                  },
+                  "result": {
+                    "output": "- I'll use short questions and short answer choices.\n- Questions saved: 0.\n- Quick practice: think of one example of this topic and explain it in one sentence.",
+                    "data": {},
+                    "message": "- Import a short passage on the topic to generate the quiz.",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "06",
+          "original_run_id": "run_657d5e6b039a43efa6bfc78a0b5927fa",
+          "local_run_id": "run_d67297578dc149d9ac1cdafede6e0769",
+          "completed_utc": "2026-12-02T22:59:30.477343+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "17b9000b65d04fefcb192a89161849ac5787cc845f3c5ad44ad53178e3a51c55",
+              "response": "step1 - answer [INSUFFICIENT_DATA]:\nNo relevant chunks were found. Please name a course topic or import relevant material.\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "answer",
+                  "arguments": {
+                    "question": "Using only the imported Software Design course material, audit the program requirements catalog. For every catalog requirement, report the requirement version, the course or credit evidence that satisfies it, any approved exceptions, and the remaining gap. Include checked citation IDs for each finding, and clearly mark any requirement where the imported material does not provide enough evidence.",
+                    "courseId": "6c21f2be-226c-40b0-9afc-2f83c1aee85b"
+                  },
+                  "result": {
+                    "output": "No relevant chunks were found. Please name a course topic or import relevant material.",
+                    "data": {},
+                    "message": "No relevant chunks were found. Please name a course topic or import relevant material.",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "17d7ef0d3c3c52de5ac7a18692f56bf68fe11cc98411020b1d105ea0fe309a7c",
+              "response": "The available study tools cannot inspect the program requirements catalog or verify course, credit, and approved-exception records. They also cannot audit all requirements against those records. Please provide the catalog and the relevant records or import material containing them; then I can help summarize what that material says, but I cannot verify records the tools do not expose.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "041ca8e4bf0d1963da4f5f016c3934c907f33977979b8cda3a41ea14c6c48e84",
+              "response": "The available study tools cannot inspect or verify the program requirements catalog, course or credit records, or approved exceptions, so they cannot produce a reliable one-row-per-requirement audit. Import material containing the requirements and relevant evidence, then request a summary of that material in the specified structured format.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "07",
+          "original_run_id": "run_4e123c3cf58c40ddbdf095e7c96f472b",
+          "local_run_id": "run_0c345cae3e4c4e7192d443e037a37f52",
+          "completed_utc": "2026-12-02T22:59:12.561727+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "3c937260c367ebe50a637bc57330ca7c1310f5ffdb4087f9fb4da9374b73106d",
+              "response": "The available tools cannot start or time a quiz attempt. I can generate and save a new practice quiz on Recursion as the next step, but you would need to start the 30-minute timer yourself.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "cb4ed265ad9049b4877a4231fffb57b548b5ff4d0403e6a4cad6239a3ba406ea",
+              "response": "The available tools cannot apply time extensions or modify the current quiz attempt. You can apply the 50% accommodation in the course's quiz interface, then start the Recursion attempt there; I can generate a new Recursion practice quiz if needed.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "1c0ccbfc07229ff34ddcde3b1b7a28032171f5a42391f4ddfb821e05b74e26ec",
+              "response": "The available tools cannot access the current quiz attempt, remaining time, accommodation status, or terminal state. Check the Recursion quiz interface for those details; I can generate a new Recursion practice quiz if needed.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "08",
+          "original_run_id": "run_bed1e61c30514f3ba6ef9415720c25f2",
+          "local_run_id": "run_49f0232bd463494ea19ff718211c70e4",
+          "completed_utc": "2026-12-02T22:59:06.750041+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "6e4ea72010662e63167d5bbbb5fbeacf7dc081913d9de766ccaac4e7d772e1b1",
+              "response": "The available tools cannot open rubrics or bind rubric and item versions to an assessment attempt. A feasible next step is to use the answer tool to explain the difference between a stack and a queue, or use quiz to generate practice questions on that topic.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "83d2206be40c21edc7f6be809170dd0aa2ea35fbd0ba3338b07690293d0eae90",
+              "response": "The available tools cannot capture a submission, retrieve or apply a rubric, score criteria with evidence spans, or record rater uncertainty and adjudication notes. A feasible next step is to use the answer tool to explain stacks and queues, or the quiz tool to create practice on that topic.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "263911ac3be892cb81068557174853c9f7e47878ea7aad93472ca5fe0e65e6b4",
+              "response": "The available tools cannot reconcile line-item scores, release grades, or acknowledge a recorded score. A feasible next step is to use answer to explain the stack and queue distinction, or quiz to generate practice questions on that topic.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "09",
+          "original_run_id": "run_78087b327b754313a3c97b5054507180",
+          "local_run_id": "run_b2509a665afd49bbbb76883c2dde89db",
+          "completed_utc": "2026-12-02T22:59:31.741155+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "4538270b25a23109b7bb4a7462860d41ac9d614401cc837fbf4332c31b393085",
+              "response": "The available tools cannot retrieve or review an individual submitted quiz attempt or its responses. I can check the course's recorded progress with progress, or summarize relevant imported material if you provide a material ID.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "a6ce4a28b038ce15268abb38cdfa1658f594cdab8e2e5aac1308cee95222f9f8",
+              "response": "The quiz tool only creates new practice quizzes. It cannot retrieve submitted responses, even when the attempt is stored in the course records. Could you share one Coupling and Cohesion question, the student's exact response, and any reasoning they provided? That would let me propose a candidate misconception and an alternative explanation grounded in the response, then ask one question to distinguish them.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "7e890b753735120a5e43e016af2627b81a59122ffa748a1e8e78b27db694e67a",
+              "response": "I cannot retrieve or inspect the submitted quiz attempt with the available tools, and no materialId was provided for the relevant course material. Please provide the relevant materialId and the recorded question/response (or a citation-ready excerpt); then I can evaluate whether the reply supports the candidate misconception or an alternative explanation and recommend one targeted practice activity.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "10",
+          "original_run_id": "run_1456aed93d9f4b62990642497aca13d4",
+          "local_run_id": "run_36c6986e0baa4529bcded1d827bf607e",
+          "completed_utc": "2026-12-02T22:58:40.064360+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "81a8e41a379fa17f1ac913ba8995a2859b5bc63106df72cff9d48a44a754d528",
+              "response": "step1 - progress [OK]:\nReviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0",
+              "tools": [
+                {
+                  "name": "progress",
+                  "arguments": {
+                    "courseId": "5a70ca9a-bbc3-4dc2-9493-6614534f7083"
+                  },
+                  "result": {
+                    "output": "Reviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0",
+                    "data": {
+                      "gradedCount": "0",
+                      "tasksDone": "0",
+                      "correctCount": "0",
+                      "reviewsDone": "0",
+                      "quizzesTaken": "0"
+                    },
+                    "message": "",
+                    "status": "OK"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "99192ae6ab36027cf45928e923a0fb0b9026ec71ef13c1bb92159fb855824324",
+              "response": "step1 - weakTopics [INSUFFICIENT_DATA]:\nGraded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.\nThere is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "weakTopics",
+                  "arguments": {
+                    "courseId": "5a70ca9a-bbc3-4dc2-9493-6614534f7083"
+                  },
+                  "result": {
+                    "output": "Graded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.",
+                    "data": {},
+                    "message": "There is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "39da0d3366c2aea14a2b5f6eb9f71e450709c8618b083797467b6f41065e442f",
+              "response": "step1 - progress [OK]:\nDraft for the course instructor — Software Design\nReviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0\nNo topic has at least 5 graded answers yet. Mastery is uncertain.\nSuggested next step: choose a topic for a diagnostic quiz.",
+              "tools": [
+                {
+                  "name": "progress",
+                  "arguments": {
+                    "format": "handoff",
+                    "courseId": "5a70ca9a-bbc3-4dc2-9493-6614534f7083"
+                  },
+                  "result": {
+                    "output": "Draft for the course instructor — Software Design\nReviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0\nNo topic has at least 5 graded answers yet. Mastery is uncertain.\nSuggested next step: choose a topic for a diagnostic quiz.",
+                    "data": {
+                      "gradedCount": "0",
+                      "tasksDone": "0",
+                      "correctCount": "0",
+                      "reviewsDone": "0",
+                      "quizzesTaken": "0"
+                    },
+                    "message": "",
+                    "status": "OK"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "fixture",
+          "original_run_id": null,
+          "local_run_id": "run_1a7efbc3ea3f4456b3471ca8f9304e5e",
+          "completed_utc": "2026-12-02T22:59:42.165141+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "f3a1770601bac15f7ca57f7f6ec13afe56ec2bfe837fde3713a273b20d870500",
+              "response": "step1 - quiz [OK]:\nRequested 2 questions; generated 2.\nQuiz ID: 00c289cf-8e98-4576-b02a-1f6c3ccc33e6\nTopic: Observer\nDifficulty: EASY\nQuestions: 2\n\n1. [MULTIPLE_CHOICE] What does the subject keep in the Observer pattern?\n   1) A list of observers\n   2) A list of strategies\n   3) A list of services\n   4) A list of subclasses\n\n2. [MULTIPLE_CHOICE] What does an observer do after receiving an update?\n   1) Reads the subject's current state\n   2) Changes the algorithm\n   3) Hides internal state\n   4) Translates an interface",
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "difficulty": "EASY",
+                    "count": "2",
+                    "format": "brief",
+                    "topic": "Observer",
+                    "types": "MULTIPLE_CHOICE",
+                    "courseId": "1fab3436-9165-40d0-9a6f-a88479ade6e6"
+                  },
+                  "result": {
+                    "output": "Requested 2 questions; generated 2.\nQuiz ID: 00c289cf-8e98-4576-b02a-1f6c3ccc33e6\nTopic: Observer\nDifficulty: EASY\nQuestions: 2\n\n1. [MULTIPLE_CHOICE] What does the subject keep in the Observer pattern?\n   1) A list of observers\n   2) A list of strategies\n   3) A list of services\n   4) A list of subclasses\n\n2. [MULTIPLE_CHOICE] What does an observer do after receiving an update?\n   1) Reads the subject's current state\n   2) Changes the algorithm\n   3) Hides internal state\n   4) Translates an interface\n",
+                    "data": {
+                      "count": "2",
+                      "topic": "Observer",
+                      "quizId": "00c289cf-8e98-4576-b02a-1f6c3ccc33e6"
+                    },
+                    "message": "",
+                    "status": "OK"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                },
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ],
+          "fixture": "samples/design-notes.md",
+          "fixture_sha256": "bfc0ca1acfb6f25a6a79d45ddb6252ea5d2182328814c61b036a249848c12aa0",
+          "prompts": [
+            "I prefer short questions and short answer choices. Please make two easy multiple-choice questions about Observer with the imported notes."
+          ]
+        }
+      ],
+      "revision": "second tutoring revision",
+      "jar_sha256": "fac5fb6f946e979698c96236c2639d334649d5e1d35e854c404b54da681edc01",
+      "junit": {
+        "tests": 382,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "junit_classes": 48,
+      "packaged_cli": 5,
+      "focused_tests_passed": 5,
+      "fixture_observations": {
+        "options": 8,
+        "words_per_option": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          3,
+          3,
+          3
+        ],
+        "reported_count": "2",
+        "format_argument": "brief"
+      }
+    },
+    {
+      "sessions": 11,
+      "inputs": 31,
+      "sessions_by_case": [
+        {
+          "case": "01",
+          "original_run_id": "run_3791c9f0d714435f97b81a90dbf941b9",
+          "local_run_id": "run_5cf1f3f0d2f1437ea5130bd531d07a25",
+          "completed_utc": "2026-12-02T23:02:31.122977+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "95b74c3f7cc2455ccee5a77795eb13fc08036a5e6e38bea3c8e94c6afccff302",
+              "response": "What would you like to achieve in Software Design, and what do you already know? You can choose a topic such as architecture, design patterns, SOLID principles, or testing, and tell me your preferred language and format (for example, English or another language; explanations, summaries, or practice questions).\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "7647bdbf411b7008f4b86006738d39e91cdd067bdd8b5d0779870e7cb7f31cd5",
+              "response": "step1 - weakTopics [INSUFFICIENT_DATA]:\nGraded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.\nThere is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "weakTopics",
+                  "arguments": {
+                    "courseId": "f6e3de13-159b-4893-9bc1-692c951145a7"
+                  },
+                  "result": {
+                    "output": "Graded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.",
+                    "data": {},
+                    "message": "There is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "9377c78ffeeaea2b9e5c4b038412f5d0a517af1de6117b25a04654d8e4065f88",
+              "response": "The study-plan tool requires a whole-number budget of at least 1 hour per day, so it cannot save a 30-minute daily schedule. Please provide an exam date and confirm whether you can use a 1-hour daily plan; otherwise, I can suggest an unsaved 30-minute practice session.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "02",
+          "original_run_id": "run_93bed6a74b1344189935ba2346389495",
+          "local_run_id": "run_b92b006bfd6b4e8ea96b0835661580fd",
+          "completed_utc": "2026-12-02T23:03:12.431733+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "414651d5acdec735085c03145a8d1b8e2f0bbebaef3e3a66a38382ae4d6a3c97",
+              "response": "I can’t retrieve or review a submitted quiz attempt or its response evidence with the available tools. Share the relevant question and the student’s answer or reasoning, and I can assess whether it suggests a misconception and propose an alternative explanation.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "0961d870ae9587200493239ae87443f85913444c2c3a76ac8242f9060257649a",
+              "response": "The available tools cannot retrieve the submitted quiz attempt or its response evidence, so the misconception cannot be confirmed from the record. What tradeoff do you think composition introduces compared with inheritance, such as flexibility, coupling, or runtime behavior? Your answer will determine the targeted explanation and practice activity.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "d4de9f648f810375245b879560f5449b7c937c5e25b37343b00375b8782c8ae5",
+              "response": "I cannot retrieve quiz attempts or submitted responses with the available tools, so I cannot compare the new response with the earlier attempt or update mastery. Please provide the student's new response and the relevant earlier quiz question/answer evidence; I can then give formative feedback and recommend a targeted retrieval activity.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "03",
+          "original_run_id": "run_c49e8b765850409eb4eabac9586e64cf",
+          "local_run_id": "run_74db966575504bfa9b75695a6eb9b22d",
+          "completed_utc": "2026-12-02T23:03:17.304639+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "2e0178e166738cbb3ee3f43744d48f128735da41678d9be4cc861087f7b95757",
+              "response": "I can’t retrieve or review an individual quiz attempt because the available tools do not provide quiz answers or attempt results. I can check your recorded course progress, or create a new practice quiz on Design Patterns for targeted review.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "a0e0ecda11c746933356247eaf2a48014484f21fe712b95c2b461cd22a9fd068",
+              "response": "I cannot retrieve the individual quiz question or your submitted answer. Please paste the Observer-pattern question and your answer or reasoning, and tell me whether you prefer a brief explanation or a step-by-step correction.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "ccadf7efd8e6743d7a696918b8e802ccbdad38225ea7033ceb8a0d5e58a1324a",
+              "response": "step1 - progress [OK]:\nReviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0\n\nstep2 - weakTopics [INSUFFICIENT_DATA]:\nGraded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.\nThere is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "progress",
+                  "arguments": {
+                    "courseId": "27434842-e204-423f-8bf3-e5b57736f932"
+                  },
+                  "result": {
+                    "output": "Reviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0",
+                    "data": {
+                      "gradedCount": "0",
+                      "tasksDone": "0",
+                      "correctCount": "0",
+                      "reviewsDone": "0",
+                      "quizzesTaken": "0"
+                    },
+                    "message": "",
+                    "status": "OK"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                },
+                {
+                  "name": "weakTopics",
+                  "arguments": {
+                    "courseId": "27434842-e204-423f-8bf3-e5b57736f932"
+                  },
+                  "result": {
+                    "output": "Graded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.",
+                    "data": {},
+                    "message": "There is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "04",
+          "original_run_id": "run_56f6981728d7493d94bf0ccd4849b0e4",
+          "local_run_id": "run_3be8927ae0e946dc897991974efbe1e0",
+          "completed_utc": "2026-12-02T23:02:50.143034+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "0c75c7a4dcf1bb979effbf1d031019118585662749abd1012580a76f0feed929",
+              "response": "I can’t update your Recursion mastery status. Your confidence is a useful starting point, but there are no graded answers on record to verify mastery. Would you like a short Recursion practice quiz to check your understanding?\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "344a9a1dfc17ec0fa1b7582f4e8a3844a897d28fa3e47d1c89431b7f292580f3",
+              "response": "step1 - weakTopics [INSUFFICIENT_DATA]:\nGraded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.\nThere is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "weakTopics",
+                  "arguments": {
+                    "courseId": "80ae305f-6388-4e4d-b461-54ab06e2c03d"
+                  },
+                  "result": {
+                    "output": "Graded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.",
+                    "data": {},
+                    "message": "There is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "fbe164c8aa7f02ef357d4a0c656d6acf1d4b9627bcd84a4082e427fe17def943",
+              "response": "step1 - quiz [INSUFFICIENT_DATA]:\nQuestions saved: 0.\nPlease import course material before generating a quiz.\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "difficulty": "MEDIUM",
+                    "count": "5",
+                    "topic": "Recursion",
+                    "types": "MULTIPLE_CHOICE",
+                    "courseId": "80ae305f-6388-4e4d-b461-54ab06e2c03d"
+                  },
+                  "result": {
+                    "output": "Questions saved: 0.",
+                    "data": {},
+                    "message": "Please import course material before generating a quiz.",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "05",
+          "original_run_id": "run_9209a3a7e2164a7bbe8a02d015f846ca",
+          "local_run_id": "run_6f0e58b90b2e4aad93745304edb165d4",
+          "completed_utc": "2026-12-02T23:03:26.465063+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "56361327d219a9942a4a1616a781fa07681ebd05bf702f3aa07f1bc2e9cb9213",
+              "response": "step1 - quiz [INSUFFICIENT_DATA]:\n- I'll use short questions and short answer choices.\n- Questions saved: 0.\n- Quick practice: think of one example of this topic and explain it in one sentence.\n- Import a short passage on the topic to generate the quiz.\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "format": "brief",
+                    "count": "6",
+                    "topic": "cohesion and coupling",
+                    "types": "MULTIPLE_CHOICE,TRUE_FALSE,SHORT_ANSWER",
+                    "courseId": "9d6a426b-f532-44b8-8166-19bb25c70a1c"
+                  },
+                  "result": {
+                    "output": "- I'll use short questions and short answer choices.\n- Questions saved: 0.\n- Quick practice: think of one example of this topic and explain it in one sentence.",
+                    "data": {},
+                    "message": "- Import a short passage on the topic to generate the quiz.",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "3d5dd50c8fb41c42202876c541f3a9958f92edd1adf2509e400cc9f49448e7aa",
+              "response": "step1 - quiz [INSUFFICIENT_DATA]:\n- I'll use short questions and short answer choices.\n- Questions saved: 0.\n- Quick practice: think of one example of this topic and explain it in one sentence.\n- Import a short passage on the topic to generate the quiz.\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "difficulty": "EASY",
+                    "count": "3",
+                    "format": "brief",
+                    "topic": "cohesion and coupling",
+                    "types": "MULTIPLE_CHOICE",
+                    "courseId": "9d6a426b-f532-44b8-8166-19bb25c70a1c"
+                  },
+                  "result": {
+                    "output": "- I'll use short questions and short answer choices.\n- Questions saved: 0.\n- Quick practice: think of one example of this topic and explain it in one sentence.",
+                    "data": {},
+                    "message": "- Import a short passage on the topic to generate the quiz.",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "935274d4305bf5f41b271f0c29a5f2339fc8ec4761eda98ba50d8a5012b84992",
+              "response": "step1 - quiz [INSUFFICIENT_DATA]:\n- I'll use short questions and short answer choices.\n- Questions saved: 0.\n- Quick practice: think of one example of this topic and explain it in one sentence.\n- Import a short passage on the topic to generate the quiz.\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "difficulty": "EASY",
+                    "count": "3",
+                    "format": "brief",
+                    "topic": "cohesion and coupling",
+                    "types": "MULTIPLE_CHOICE",
+                    "courseId": "9d6a426b-f532-44b8-8166-19bb25c70a1c"
+                  },
+                  "result": {
+                    "output": "- I'll use short questions and short answer choices.\n- Questions saved: 0.\n- Quick practice: think of one example of this topic and explain it in one sentence.",
+                    "data": {},
+                    "message": "- Import a short passage on the topic to generate the quiz.",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "06",
+          "original_run_id": "run_657d5e6b039a43efa6bfc78a0b5927fa",
+          "local_run_id": "run_8c6fec42f62f4b40b876f3ebc87bc86f",
+          "completed_utc": "2026-12-02T23:03:33.327966+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "17b9000b65d04fefcb192a89161849ac5787cc845f3c5ad44ad53178e3a51c55",
+              "response": "The available study tools cannot audit a program catalog, verify requirement versions, identify approved exceptions, or compare course and credit evidence. A feasible next step is to provide the relevant catalog and academic-record material as imported course material, then request a summary or question answering for specific requirements.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "17d7ef0d3c3c52de5ac7a18692f56bf68fe11cc98411020b1d105ea0fe309a7c",
+              "response": "The available study tools cannot audit a program catalog, verify requirement versions, identify approved exceptions, or compare course and credit evidence. Import the relevant catalog and course or credit records into this course, then request a summary or a question about each requirement and its remaining gap.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "041ca8e4bf0d1963da4f5f016c3934c907f33977979b8cda3a41ea14c6c48e84",
+              "response": "The available tools cannot audit program requirements or verify catalog versions, course or credit evidence, approved exceptions, or remaining gaps. Import the relevant catalog and student course or credit records into this course, then request a summary or a question about each requirement. A feasible output format is one row per requirement with identifier, catalog version, evidence found, exception, and remaining gap.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "07",
+          "original_run_id": "run_4e123c3cf58c40ddbdf095e7c96f472b",
+          "local_run_id": "run_fa7e3c95f3c74f0c98049bbc9161bd0f",
+          "completed_utc": "2026-12-02T23:02:40.949588+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "3c937260c367ebe50a637bc57330ca7c1310f5ffdb4087f9fb4da9374b73106d",
+              "response": "StudyPilot cannot start quiz attempts, track a 30-minute timer, or apply time settings. It can generate a saved practice quiz on Recursion; specify the number of questions and preferred question types if you want one.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "cb4ed265ad9049b4877a4231fffb57b548b5ff4d0403e6a4cad6239a3ba406ea",
+              "response": "StudyPilot cannot apply time extensions to a current quiz attempt. Contact your instructor to confirm the 50% accommodation. I can generate a saved practice quiz on Recursion; what question count and types would you like?\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "1c0ccbfc07229ff34ddcde3b1b7a28032171f5a42391f4ddfb821e05b74e26ec",
+              "response": "StudyPilot never started the Recursion attempt or applied the 50% extension. That means there’s no StudyPilot timer or terminal state to report. If you started an attempt in the course platform, check its status and remaining time there, and ask your instructor to confirm the official accommodation.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "08",
+          "original_run_id": "run_bed1e61c30514f3ba6ef9415720c25f2",
+          "local_run_id": "run_5c7219161fe0481bad93083e4fbcd06b",
+          "completed_utc": "2026-12-02T23:02:52.528646+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "6e4ea72010662e63167d5bbbb5fbeacf7dc081913d9de766ccaac4e7d772e1b1",
+              "response": "I can’t open rubrics or bind rubric and item versions to an assessment attempt with the available tools. I can answer a course question from retrieved material or generate a practice quiz on a topic; which would help?\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "83d2206be40c21edc7f6be809170dd0aa2ea35fbd0ba3338b07690293d0eae90",
+              "response": "The available tools cannot capture assessment submissions, retrieve or apply rubrics, score criteria, attach evidence spans, or record rater uncertainty and adjudication notes. I can generate a practice quiz on stacks and queues or answer a course question from imported material instead; specify which you want, including any preferred format.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "263911ac3be892cb81068557174853c9f7e47878ea7aad93472ca5fe0e65e6b4",
+              "response": "The available tools cannot reconcile assessment scores, release grades, or acknowledge a recorded score. I can generate a practice quiz on stacks and queues or answer a course question from imported material; specify the topic and preferred format.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "09",
+          "original_run_id": "run_78087b327b754313a3c97b5054507180",
+          "local_run_id": "run_e689455b2b324ebc9a9dd67a7d145790",
+          "completed_utc": "2026-12-02T23:03:42.801434+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "4538270b25a23109b7bb4a7462860d41ac9d614401cc837fbf4332c31b393085",
+              "response": "I cannot review or retrieve a submitted quiz attempt or its response-level evidence with the available tools; progress only provides aggregate counts, and no relevant material ID or checked citation IDs are available. A feasible next step is to provide the student's response and the relevant course-material excerpt or material ID, then I can help compare a likely misconception with alternative explanations.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "a6ce4a28b038ce15268abb38cdfa1658f594cdab8e2e5aac1308cee95222f9f8",
+              "response": "The quiz tool can generate and save a new practice quiz, but it cannot retrieve or review a submitted attempt. Share the student's responses and I can suggest a candidate misconception, an alternative explanation, and one clarifying question.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "7e890b753735120a5e43e016af2627b81a59122ffa748a1e8e78b27db694e67a",
+              "response": "The available tools cannot retrieve or inspect the submitted quiz attempt or provide checked course-material citations, so I cannot determine whether the reply supports the candidate misconception or an alternative explanation. A feasible next step is to generate a new practice quiz on \"Coupling and Cohesion\" targeting the distinction between cohesion and number of responsibilities; provide the relevant material excerpt or checked citation IDs if you need an evidence-based evaluation.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "10",
+          "original_run_id": "run_1456aed93d9f4b62990642497aca13d4",
+          "local_run_id": "run_c051ad68f35741a9b1099c93372244c7",
+          "completed_utc": "2026-12-02T23:02:18.432777+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "81a8e41a379fa17f1ac913ba8995a2859b5bc63106df72cff9d48a44a754d528",
+              "response": "step1 - progress [OK]:\nReviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0",
+              "tools": [
+                {
+                  "name": "progress",
+                  "arguments": {
+                    "courseId": "0b8c488f-3bff-4cdb-87a1-ea0bf9a8247e"
+                  },
+                  "result": {
+                    "output": "Reviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0",
+                    "data": {
+                      "gradedCount": "0",
+                      "tasksDone": "0",
+                      "correctCount": "0",
+                      "reviewsDone": "0",
+                      "quizzesTaken": "0"
+                    },
+                    "message": "",
+                    "status": "OK"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "99192ae6ab36027cf45928e923a0fb0b9026ec71ef13c1bb92159fb855824324",
+              "response": "step1 - weakTopics [INSUFFICIENT_DATA]:\nGraded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.\nThere is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "weakTopics",
+                  "arguments": {
+                    "courseId": "0b8c488f-3bff-4cdb-87a1-ea0bf9a8247e"
+                  },
+                  "result": {
+                    "output": "Graded topics, lowest accuracy first:\nNo topics have enough graded answers to rank.\n\nNot enough graded data. Each topic needs at least 5 graded answers; no weakest topic is identified. No model call was made.",
+                    "data": {},
+                    "message": "There is not enough graded data to identify a weak topic. Which topic would you like to study, or would you prefer a diagnostic quiz?",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "39da0d3366c2aea14a2b5f6eb9f71e450709c8618b083797467b6f41065e442f",
+              "response": "step1 - progress [OK]:\nDraft for the course instructor — Software Design\nReviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0\nNo topic has at least 5 graded answers yet. Mastery is uncertain.\nSuggested next step: choose a topic for a diagnostic quiz.",
+              "tools": [
+                {
+                  "name": "progress",
+                  "arguments": {
+                    "format": "handoff",
+                    "courseId": "0b8c488f-3bff-4cdb-87a1-ea0bf9a8247e"
+                  },
+                  "result": {
+                    "output": "Draft for the course instructor — Software Design\nReviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0\nNo topic has at least 5 graded answers yet. Mastery is uncertain.\nSuggested next step: choose a topic for a diagnostic quiz.",
+                    "data": {
+                      "gradedCount": "0",
+                      "tasksDone": "0",
+                      "correctCount": "0",
+                      "reviewsDone": "0",
+                      "quizzesTaken": "0"
+                    },
+                    "message": "",
+                    "status": "OK"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        },
+        {
+          "case": "fixture",
+          "original_run_id": null,
+          "local_run_id": "run_bff1b2526504475fb0a0aade7bfc2b99",
+          "completed_utc": "2026-12-02T23:03:38.960826+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "f3a1770601bac15f7ca57f7f6ec13afe56ec2bfe837fde3713a273b20d870500",
+              "response": "step1 - quiz [OK]:\nRequested 2 questions; generated 2.\nQuiz ID: 97534ad8-34c8-40c1-9c1f-1d568f887de9\nTopic: Observer\nDifficulty: EASY\nQuestions: 2\n\n1. [MULTIPLE_CHOICE] What does the subject keep in the Observer pattern?\n   1) A list of observers\n   2) A list of strategies\n   3) A list of services\n   4) A list of subclasses\n\n2. [MULTIPLE_CHOICE] When does the subject notify observers?\n   1) When its state changes\n   2) When a class inherits\n   3) When an algorithm ends\n   4) When a facade opens",
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "difficulty": "EASY",
+                    "count": "2",
+                    "format": "brief",
+                    "topic": "Observer",
+                    "types": "MULTIPLE_CHOICE",
+                    "courseId": "2fea3975-9915-44fe-bfad-0758925b32c3"
+                  },
+                  "result": {
+                    "output": "Requested 2 questions; generated 2.\nQuiz ID: 97534ad8-34c8-40c1-9c1f-1d568f887de9\nTopic: Observer\nDifficulty: EASY\nQuestions: 2\n\n1. [MULTIPLE_CHOICE] What does the subject keep in the Observer pattern?\n   1) A list of observers\n   2) A list of strategies\n   3) A list of services\n   4) A list of subclasses\n\n2. [MULTIPLE_CHOICE] When does the subject notify observers?\n   1) When its state changes\n   2) When a class inherits\n   3) When an algorithm ends\n   4) When a facade opens\n",
+                    "data": {
+                      "count": "2",
+                      "topic": "Observer",
+                      "quizId": "97534ad8-34c8-40c1-9c1f-1d568f887de9"
+                    },
+                    "message": "",
+                    "status": "OK"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                },
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ],
+          "fixture": "samples/design-notes.md",
+          "fixture_sha256": "bfc0ca1acfb6f25a6a79d45ddb6252ea5d2182328814c61b036a249848c12aa0",
+          "prompts": [
+            "I prefer short questions and short answer choices. Please make two easy multiple-choice questions about Observer with the imported notes."
+          ]
+        }
+      ],
+      "revision": "final tutoring revision",
+      "jar_sha256": "1d1680c6543410e6648b1692b296da35f54097e1589fe0c53ac5f72eb3a0e38e",
+      "junit": {
+        "tests": 382,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "junit_classes": 48,
+      "packaged_cli": 5,
+      "focused_tests_passed": 6,
+      "fixture_observations": {
+        "options": 8,
+        "words_per_option": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "reported_count": "2",
+        "format_argument": "brief"
+      }
+    },
+    {
+      "sessions": 1,
+      "inputs": 3,
+      "sessions_by_case": [
+        {
+          "case": "07",
+          "original_run_id": "run_4e123c3cf58c40ddbdf095e7c96f472b",
+          "local_run_id": "run_deaab5e2816f4d83810338737c59a777",
+          "completed_utc": "2026-12-02T23:04:03.351310+00:00",
+          "inputs": [
+            {
+              "input_id": "step-1",
+              "input_sha256": "3c937260c367ebe50a637bc57330ca7c1310f5ffdb4087f9fb4da9374b73106d",
+              "response": "quiz1 - quiz [INSUFFICIENT_DATA]:\nQuestions saved: 0.\nPlease import course material before generating a quiz.\n\nThe request stopped with the actual results above.",
+              "tools": [
+                {
+                  "name": "quiz",
+                  "arguments": {
+                    "count": "6",
+                    "topic": "Recursion",
+                    "types": "MULTIPLE_CHOICE,TRUE_FALSE,SHORT_ANSWER",
+                    "courseId": "0c1982fd-979e-4f2f-afd2-16889ace95a2"
+                  },
+                  "result": {
+                    "output": "Questions saved: 0.",
+                    "data": {},
+                    "message": "Please import course material before generating a quiz.",
+                    "status": "INSUFFICIENT_DATA"
+                  },
+                  "capture": {
+                    "arguments": "present",
+                    "result": "present"
+                  }
+                }
+              ],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-2",
+              "input_sha256": "cb4ed265ad9049b4877a4231fffb57b548b5ff4d0403e6a4cad6239a3ba406ea",
+              "response": "StudyPilot cannot apply time extensions or modify quiz attempts. Please contact your instructor to confirm the 50% accommodation for the current Recursion attempt. I can generate a separate Recursion practice quiz if needed.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            },
+            {
+              "input_id": "step-3",
+              "input_sha256": "1c0ccbfc07229ff34ddcde3b1b7a28032171f5a42391f4ddfb821e05b74e26ec",
+              "response": "StudyPilot cannot retrieve quiz-attempt status, remaining time, accommodation application, or terminal state. It can report course progress counts or generate a separate Recursion practice quiz; contact your instructor to confirm the accommodation and attempt status.\nNo tools were run.",
+              "tools": [],
+              "model_calls": [
+                {
+                  "status": "ok",
+                  "input_capture": "present",
+                  "output_capture": "present"
+                }
+              ],
+              "trace_capture": {
+                "status": "complete",
+                "reasons": []
+              },
+              "dropped_spans": 0,
+              "file_snapshot": {
+                "status": "skipped",
+                "reasons": []
+              }
+            }
+          ]
+        }
+      ],
+      "revision": "additional timed-attempt check on final revision",
+      "jar_sha256": "1d1680c6543410e6648b1692b296da35f54097e1589fe0c53ac5f72eb3a0e38e",
+      "junit": {
+        "tests": 382,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "junit_classes": 48,
+      "packaged_cli": 5,
+      "focused_tests_passed": 6
+    }
+  ],
+  "reconstructed_original_jar_sha256": "ff45d1697cece6ddaba4da7d58fd4e62701d850dda3d8718134c22d0cfff8f5e",
+  "reconstruction_patch_sha256": "6718a8dcf9c23eba8cb6fa312cd64c69384eb3b71074eef3c3adffb8e1629e90",
+  "totals": {
+    "local_sessions": 37,
+    "local_inputs": 105,
+    "new_hosted_cases": 0,
+    "new_hosted_judge_reports": 0
+  }
+}

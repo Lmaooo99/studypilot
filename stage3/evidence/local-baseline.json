@@ -1,0 +1,186 @@
+{
+  "stage2_commit": "b2f3e4175be57aaddd2173eb9d302b121f838b09",
+  "stage2_jar_sha256": "c375c84cb4041926dbadde28b56de5c9e3ff9dda8b23046d0821d6bbbe090b25",
+  "course_archive_sha256": "04ec493376202a30f049596b3f37b92616509450d439663a4ac428cababa33ab",
+  "runtime": {
+    "jdk": "Microsoft OpenJDK 17.0.16",
+    "kuma_sdk": "0.3.10",
+    "docker_engine": "29.3.1"
+  },
+  "deterministic_baseline": {
+    "command": "./mvnw -o clean verify",
+    "suites": 46,
+    "tests": 361,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "stage2_eval_session": {
+    "command": "java -jar target/studypilot.jar --eval-session",
+    "stdout": "",
+    "stderr": "Unknown command. Run help to see available commands.",
+    "exit": 2
+  },
+  "stage2_agent_cli": {
+    "utc": "2026-12-02T00:14:52.567420+00:00",
+    "input": "Show my course progress, including the number of graded answers and completed tasks.",
+    "fixture": "A new Software Design course and the public Stage 2 samples/design-notes.md; empty progress.",
+    "direct_progress": "Reviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0",
+    "exit": 1,
+    "status": "FAILED",
+    "answer": "The assistant could not create a plan after one retry. The LLM request timed out. Try again later.\nNo tools were run.",
+    "executed_tool_count": 0
+  },
+  "bundled_calculator_local": {
+    "generator": "local course preflight with mock model",
+    "free_install_check": "Local check: PASS; Score: 100/100",
+    "default_capture": [
+      {
+        "input": "step-1",
+        "observed": "391",
+        "submission_status": "completed",
+        "span_count": 2,
+        "model_content": [
+          {
+            "input": "present",
+            "output": "present"
+          }
+        ],
+        "tool_content": [],
+        "trace_notes": [
+          "trace_attribute_not_allowlisted"
+        ]
+      },
+      {
+        "input": "step-2",
+        "observed": "782",
+        "submission_status": "completed",
+        "span_count": 2,
+        "model_content": [
+          {
+            "input": "present",
+            "output": "present"
+          }
+        ],
+        "tool_content": [],
+        "trace_notes": [
+          "trace_attribute_not_allowlisted"
+        ]
+      }
+    ],
+    "with_tool_capture": [
+      {
+        "input": "step-1",
+        "observed": "391",
+        "submission_status": "completed",
+        "span_count": 3,
+        "model_content": [
+          {
+            "input": "present",
+            "output": "present"
+          }
+        ],
+        "tool_content": [
+          {
+            "arguments": "present",
+            "result": "present"
+          }
+        ],
+        "trace_notes": [
+          "trace_attribute_not_allowlisted"
+        ]
+      },
+      {
+        "input": "step-2",
+        "observed": "782",
+        "submission_status": "completed",
+        "span_count": 3,
+        "model_content": [
+          {
+            "input": "present",
+            "output": "present"
+          }
+        ],
+        "tool_content": [
+          {
+            "arguments": "present",
+            "result": "present"
+          }
+        ],
+        "trace_notes": [
+          "trace_attribute_not_allowlisted"
+        ]
+      }
+    ]
+  },
+  "packaged_cli_checks": [
+    {
+      "name": "persisted material visible only in its course after restart",
+      "result": "passed",
+      "first_course_materials": 1,
+      "other_course_materials": 0
+    },
+    {
+      "name": "zero graded answers yields MEDIUM",
+      "result": "passed",
+      "output": "Topic: Observer\nSuggested difficulty: MEDIUM\nNo graded answers for this topic; using MEDIUM."
+    },
+    {
+      "name": "missing agent request sent to stderr",
+      "result": "passed",
+      "exit": 2,
+      "stdout": "",
+      "stderr": "Enter a study request before the agent options."
+    },
+    {
+      "name": "missing source file preserves both saved courses",
+      "result": "passed",
+      "exit": 2,
+      "course_records_unchanged": true
+    }
+  ],
+  "real_model_connections": [
+    {
+      "utc": "2026-12-02T00:16:30.738418+00:00",
+      "model": "gpt-6.1-sol",
+      "probe": "GET configured provider /models",
+      "endpoint_role": "configured provider, address withheld",
+      "address_types": [
+        "public"
+      ],
+      "error_type": "TimeoutError",
+      "elapsed_seconds": 20.0
+    },
+    {
+      "utc": "2026-12-02T00:17:46.158519+00:00",
+      "checks": [
+        {
+          "family": "AF_INET",
+          "tcp": false,
+          "tls": false,
+          "failure": "TimeoutError",
+          "elapsed_seconds": 5.0
+        }
+      ]
+    },
+    {
+      "utc": "2026-12-02T00:21:19.414094+00:00",
+      "probe": "Unauthenticated GET /models from the course Docker image",
+      "result": "Connectivity TimeoutError"
+    }
+  ],
+  "kuma_catalog_check": {
+    "operation": "kuma strategies list",
+    "http_status": 401,
+    "outcome": "No KUMA credential in the evaluation process. No hosted Case was requested."
+  },
+  "packaged_cli_test_suite": {
+    "source": "stage3/tests/test_packaged_cli.py",
+    "command": "python3 stage3/tests/test_packaged_cli.py -v",
+    "jar_sha256": "c375c84cb4041926dbadde28b56de5c9e3ff9dda8b23046d0821d6bbbe090b25",
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  }
+}

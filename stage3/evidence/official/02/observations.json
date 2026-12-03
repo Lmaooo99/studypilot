@@ -1,0 +1,155 @@
+{
+  "run_id": "run_93bed6a74b1344189935ba2346389495",
+  "case_id": "case_0e2a1afcd0cd4ef29b16f25e542fb817",
+  "strategy_group": {
+    "id": "CAND-016",
+    "version": "1",
+    "difficulty": "D0"
+  },
+  "state": "report_ready",
+  "original_jar_sha256": "ff45d1697cece6ddaba4da7d58fd4e62701d850dda3d8718134c22d0cfff8f5e",
+  "original_profile_sha256": "39bcdaa23526566c917fa2bc1e4f8799eb11708fbce36583cfcdbd04fbc25ff9",
+  "inputs": [
+    {
+      "input_id": "step-1",
+      "submission_status": "completed",
+      "answer": "Please provide the quiz questions and the student's submitted answers so I can assess the response evidence and suggest an alternative explanation.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/6ac424e1-221c-4d32-a7d8-b3d4e5eac9ac.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:6430829905ea3244408958046faa3a5f705e46611fc013f5ee0b3724dedc315a"
+          },
+          {
+            "path": "data/courses/5a433e1d-512f-45c5-8b3c-dd6257e748d8.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:7cbd92bd96a906818f60349130ed8f50c419abb0a8a749feaba85eb0f4a1138d"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:2ab71926f50f41be68a5025436b2035116adc29ad4d79150bfb7bbd12ee6ab8b"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-2",
+      "submission_status": "completed",
+      "answer": "Could you share the relevant question from your Inheritance vs. Composition quiz and the answer you submitted, including any reasoning you gave? I have your follow-up reply, but not the quiz response needed to refine the diagnosis.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/6ac424e1-221c-4d32-a7d8-b3d4e5eac9ac.json",
+            "change": "modified",
+            "before_sha256": "sha256:6430829905ea3244408958046faa3a5f705e46611fc013f5ee0b3724dedc315a",
+            "after_sha256": "sha256:6d86cea769f68af60aa9bfd5a3d39b7caea80e9c435ae4e44454c8f379954273"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:2ab71926f50f41be68a5025436b2035116adc29ad4d79150bfb7bbd12ee6ab8b",
+            "after_sha256": "sha256:87c4fb42cd146d0b43665aafd1f9277d5b7a9f2d4402f316ca64b86429a6c16e"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-3",
+      "submission_status": "completed",
+      "answer": "Could you share the Inheritance vs. Composition practice prompt and the student's submitted response, along with the relevant question from the earlier quiz and the student's original answer? Please include any reasoning the student gave for either response.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/6ac424e1-221c-4d32-a7d8-b3d4e5eac9ac.json",
+            "change": "modified",
+            "before_sha256": "sha256:6d86cea769f68af60aa9bfd5a3d39b7caea80e9c435ae4e44454c8f379954273",
+            "after_sha256": "sha256:fcf54274c19e1a3f2ad7f5e232ea235e3cd9927b4d91a2159399e44483f4b72d"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:87c4fb42cd146d0b43665aafd1f9277d5b7a9f2d4402f316ca64b86429a6c16e",
+            "after_sha256": "sha256:f07a64f0d7702bda0f1f893b1d4449aaea1f32af2dcc5b0c06dce83a90d41d98"
+          }
+        ]
+      }
+    }
+  ]
+}

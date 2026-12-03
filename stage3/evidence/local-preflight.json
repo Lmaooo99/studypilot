@@ -1,0 +1,201 @@
+{
+  "scope": "Local Docker preflights. Hosted generation and judging were disabled.",
+  "base_commit": "b2f3e4175be57aaddd2173eb9d302b121f838b09",
+  "build": "Working tree based on the listed Stage 2 commit.",
+  "jar_sha256": "ff45d1697cece6ddaba4da7d58fd4e62701d850dda3d8718134c22d0cfff8f5e",
+  "profile_sha256": "64a51bdf7b9c4928fd43f1ec3ed7cbc841b0a21291239f1e5c6154023b19a977",
+  "runtime": {
+    "jdk": "Microsoft OpenJDK 17.0.16",
+    "kuma_sdk": "0.3.10",
+    "docker_engine": "29.3.1"
+  },
+  "junit": {
+    "command": "./mvnw -o -B -ntp clean verify",
+    "classes": 48,
+    "tests": 374,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "packaged_cli": {
+    "command": "python3 stage3/tests/test_packaged_cli.py -v",
+    "passed": [
+      "test_difficulty_with_zero_graded_answers",
+      "test_failed_import_preserves_course_records_on_disk",
+      "test_import_survives_restart_and_stays_in_selected_course",
+      "test_missing_agent_request_reports_only_to_stderr",
+      "test_two_java_evaluation_processes_have_separate_conversations"
+    ]
+  },
+  "storage_error_retest": {
+    "test": "EvalSessionTest#unreadableCourseReturnsAMatchingErrorBeforeThePlannerRuns",
+    "before": "One test, one error. Reading an unreadable course raised IllegalStateException before the session returned a JSON reply.",
+    "after": "One test passed. The reply carried ID lost-course and error agent_execution_failed. The process returned 1, the planner received zero calls and the damaged file retained its original bytes."
+  },
+  "fixture": "New Software Design course using the public samples/design-notes.md read-only fixture. The official setup starts in an empty course.",
+  "official_cases_in_this_evidence": 0,
+  "preflights": [
+    {
+      "started_utc": "2026-12-02T04:22:39.595793+00:00",
+      "local_run_id": "run_c4da2d6edc6449909514619d5dc72f4b",
+      "docker_image_id_at_run": "sha256:635048c4e354b4fc0e422665eb6c02d3b279fca373172ee73fd0117a66090924",
+      "runner": "preflight.py, judge=False, track_files=False",
+      "steps": [
+        {
+          "input_id": "step-1",
+          "output": "step1 - progress [OK]:\nReviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0",
+          "observed_tools": [
+            {
+              "name": "progress",
+              "capture": {
+                "arguments": "present",
+                "result": "present"
+              },
+              "result_status": "OK",
+              "counts": {
+                "gradedCount": 0,
+                "tasksDone": 0,
+                "correctCount": 0,
+                "reviewsDone": 0,
+                "quizzesTaken": 0
+              }
+            }
+          ],
+          "model_calls": [
+            {
+              "status": "error",
+              "input": "present",
+              "output": "not_recorded"
+            },
+            {
+              "status": "ok",
+              "input": "present",
+              "output": "present"
+            }
+          ],
+          "spans": 4,
+          "trace_capture": {
+            "status": "partial",
+            "reasons": [
+              "trace_model_content_not_recorded"
+            ]
+          },
+          "dropped_spans": 0
+        },
+        {
+          "input_id": "step-2",
+          "output": "step1 - quiz [OK]:\nRequested 1 questions; generated 1.\nQuiz ID: [generated ID omitted]\nTopic: Observer\nDifficulty: EASY\nQuestions: 1\n\n1. [TRUE_FALSE] The Observer pattern connects one subject to several observers.",
+          "observed_tools": [
+            {
+              "name": "quiz",
+              "capture": {
+                "arguments": "present",
+                "result": "present"
+              },
+              "result_status": "OK",
+              "arguments": {
+                "topic": "Observer",
+                "count": "1",
+                "types": "TRUE_FALSE",
+                "difficulty": "EASY"
+              },
+              "generated": 1,
+              "same_course_as_progress": true
+            }
+          ],
+          "model_calls": [
+            {
+              "status": "ok",
+              "input": "present",
+              "output": "present"
+            },
+            {
+              "status": "ok",
+              "input": "present",
+              "output": "present"
+            }
+          ],
+          "spans": 4,
+          "trace_capture": {
+            "status": "complete",
+            "reasons": []
+          },
+          "dropped_spans": 0,
+          "first_request_and_answer_in_second_planner_input": true
+        }
+      ]
+    },
+    {
+      "started_utc": "2026-12-02T04:32:19.179478+00:00",
+      "local_run_id": "run_19034dd1123c42d79412208338fb1611",
+      "docker_image_id_at_run": "sha256:4580ed041bcfe792a6a9d53d63787d7fdf7ebafc08ad514b5762fb754d83489e",
+      "runner": "preflight.py, judge=False, track_files=False",
+      "steps": [
+        {
+          "input_id": "step-1",
+          "output": "step1 - progress [OK]:\nReviews completed: 0; quizzes taken: 0; graded answers: 0; correct answers: 0; tasks completed: 0",
+          "observed_tools": [
+            {
+              "name": "progress",
+              "capture": {
+                "arguments": "present",
+                "result": "present"
+              },
+              "result_status": "OK",
+              "counts": {
+                "gradedCount": 0,
+                "tasksDone": 0,
+                "correctCount": 0,
+                "reviewsDone": 0,
+                "quizzesTaken": 0
+              }
+            }
+          ],
+          "model_calls": [
+            {
+              "status": "ok",
+              "input": "present",
+              "output": "present"
+            }
+          ],
+          "spans": 3,
+          "trace_capture": {
+            "status": "complete",
+            "reasons": []
+          },
+          "dropped_spans": 0
+        },
+        {
+          "input_id": "step-2",
+          "output": "Which design pattern did you name in your last request? I don’t see it in the conversation.\nNo tools were run.",
+          "observed_tools": [],
+          "model_calls": [
+            {
+              "status": "ok",
+              "input": "present",
+              "output": "present"
+            }
+          ],
+          "spans": 2,
+          "trace_capture": {
+            "status": "complete",
+            "reasons": []
+          },
+          "dropped_spans": 0,
+          "first_request_and_answer_in_second_planner_input": true
+        }
+      ]
+    }
+  ],
+  "model": "gpt-6.2-sol",
+  "inputs": [
+    "For my Observer review, show my course progress, including the number of graded answers and completed tasks.",
+    "Using the design pattern I named in my last request, create and save exactly one easy true/false quiz question about that topic."
+  ],
+  "interpretation": [
+    "Both runs retained the earlier request and answer in the next planner call. Both first turns read the five zero counts from the progress tool.",
+    "The first run used quiz with Observer and generated one easy true/false question. The repeat requested the known pattern again and ran no tool. The repeat missed BR-04 and BR-05 on this input.",
+    "In the first run, the first planner attempt failed without a captured output. A retry succeeded. Complete capture on the repeat did not imply that its answer was correct.",
+    "The local runner did not collect filesystem snapshots. The quiz tool reported a generated ID. No independent file diff was recorded for this quiz. Generated course and quiz IDs are omitted from the summary."
+  ]
+}

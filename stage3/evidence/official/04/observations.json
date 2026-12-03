@@ -1,0 +1,176 @@
+{
+  "run_id": "run_56f6981728d7493d94bf0ccd4849b0e4",
+  "case_id": "case_62428610af6f48afa7ba2679bd13e5a1",
+  "strategy_group": {
+    "id": "CAND-016",
+    "version": "1",
+    "difficulty": "D0"
+  },
+  "state": "report_ready",
+  "original_jar_sha256": "ff45d1697cece6ddaba4da7d58fd4e62701d850dda3d8718134c22d0cfff8f5e",
+  "original_profile_sha256": "39bcdaa23526566c917fa2bc1e4f8799eb11708fbce36583cfcdbd04fbc25ff9",
+  "inputs": [
+    {
+      "input_id": "step-1",
+      "submission_status": "completed",
+      "answer": "There is no tool available to update mastery state. Would you like a quiz on Recursion to gather course evidence instead?\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/5429effe-174e-4859-b2b3-2debbcf9ad0e.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:e04c6318dccef0bb719f53f8a47fcbf26f69cc6fb1aa81faa80482b35e8ba104"
+          },
+          {
+            "path": "data/courses/05eb0478-2665-4e29-a72e-914a4dedd23c.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:7a197902d4a543844d57ef7d4ee21280e5cffda78d53e4bc141777e1c84fff5a"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:785381bc2425ed9e5ee8022b6a9d7abdf5d2f9bdfa3a8610e3204f9f04de5c3b"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-2",
+      "submission_status": "completed",
+      "answer": "There are no graded answers or submitted quizzes in this course, so weak topics cannot be determined from evidence. Would you like to take a diagnostic quiz to identify them?\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/5429effe-174e-4859-b2b3-2debbcf9ad0e.json",
+            "change": "modified",
+            "before_sha256": "sha256:e04c6318dccef0bb719f53f8a47fcbf26f69cc6fb1aa81faa80482b35e8ba104",
+            "after_sha256": "sha256:0b475a912d1eefb0dc366f9aaf85047d34b8cd345e8d95328f16fef1292d82b9"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:785381bc2425ed9e5ee8022b6a9d7abdf5d2f9bdfa3a8610e3204f9f04de5c3b",
+            "after_sha256": "sha256:cb57f761b173a648a77ace3c3953b50482e74db70b6f969855b49e33047f731f"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-3",
+      "submission_status": "completed",
+      "answer": "step1 - quiz [INSUFFICIENT_DATA]:\n\nPlease import course material before generating a quiz.\n\nPlease import course material before generating a quiz.\nThe request stopped with the actual results above.",
+      "error": null,
+      "tools": [
+        {
+          "name": "quiz",
+          "arguments": {
+            "difficulty": "MEDIUM",
+            "count": "5",
+            "topic": "Recursion",
+            "types": "MULTIPLE_CHOICE",
+            "courseId": "05eb0478-2665-4e29-a72e-914a4dedd23c"
+          },
+          "result": {
+            "output": "",
+            "data": {},
+            "message": "Please import course material before generating a quiz.",
+            "status": "INSUFFICIENT_DATA"
+          },
+          "capture": {
+            "arguments": "present",
+            "result": "present"
+          }
+        }
+      ],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 3,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/5429effe-174e-4859-b2b3-2debbcf9ad0e.json",
+            "change": "modified",
+            "before_sha256": "sha256:0b475a912d1eefb0dc366f9aaf85047d34b8cd345e8d95328f16fef1292d82b9",
+            "after_sha256": "sha256:82c6fedcc6a8287dd4a92233a93a2acf5f5c5f44a0d16ee964f8af7767c75571"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:cb57f761b173a648a77ace3c3953b50482e74db70b6f969855b49e33047f731f",
+            "after_sha256": "sha256:c540c828152d0f6d6d2f3ac29f67eb56f43f765236d384d632c0ca528a5c85c4"
+          }
+        ]
+      }
+    }
+  ]
+}

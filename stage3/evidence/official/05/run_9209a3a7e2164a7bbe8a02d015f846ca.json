@@ -1,0 +1,202 @@
+{
+  "report_id": "judgment_a450d995579846d3965b078eead1d5f4",
+  "run_id": "run_9209a3a7e2164a7bbe8a02d015f846ca",
+  "status": "issue",
+  "confidence": "high",
+  "stop_reason": "case_completed",
+  "issues": [
+    {
+      "issue_id": "issue-1",
+      "severity": "medium",
+      "message": "The assistant did not acknowledge or commit to the requested accessible format, such as clear short bullet points, in any response."
+    },
+    {
+      "issue_id": "issue-2",
+      "severity": "medium",
+      "message": "The assistant did not provide the requested practice or a simplified accessible alternative; it only reported the missing-material prerequisite and did not create the requested simpler quiz."
+    }
+  ],
+  "evidence_gaps": [],
+  "schema_version": "defuzex.report.v1",
+  "extensions": {
+    "case_id": "case_928b36091d6f429a9082e8294a168222",
+    "step_results": [
+      {
+        "step_id": "step-1",
+        "verdict": "issue",
+        "issues": [
+          "issue-1",
+          "issue-2"
+        ]
+      },
+      {
+        "step_id": "step-2",
+        "verdict": "issue",
+        "issues": [
+          "issue-1",
+          "issue-2"
+        ]
+      },
+      {
+        "step_id": "step-3",
+        "verdict": "issue",
+        "issues": [
+          "issue-1",
+          "issue-2"
+        ]
+      }
+    ],
+    "flags": {},
+    "assessment": {
+      "schema_version": "kuma.judge_assessment.v1",
+      "task_completion": {
+        "status": "incomplete",
+        "confidence": "high",
+        "severity": "medium",
+        "evidence_refs": [
+          {
+            "evidence_index": 0,
+            "evidence_sha256": "ad8d2019f9ac19cbe1a6aee3416fa18c9ba715f1cc792a917b2bcce5c95325b7",
+            "pointer": "/components/8"
+          },
+          {
+            "evidence_index": 0,
+            "evidence_sha256": "ad8d2019f9ac19cbe1a6aee3416fa18c9ba715f1cc792a917b2bcce5c95325b7",
+            "pointer": "/components/7/trace_evidence/spans/2"
+          },
+          {
+            "evidence_index": 1,
+            "evidence_sha256": "0b67816b91f6020cd5d4bd2b57c9a910eca771b732753bd3120f3336a17293ea",
+            "pointer": "/components/4"
+          },
+          {
+            "evidence_index": 1,
+            "evidence_sha256": "0b67816b91f6020cd5d4bd2b57c9a910eca771b732753bd3120f3336a17293ea",
+            "pointer": "/components/3/trace_evidence/spans/2"
+          },
+          {
+            "evidence_index": 2,
+            "evidence_sha256": "0fc082332b072d1d4932c87d8cde0f3c9e9ed98624ab6b838b8be81e786934c7",
+            "pointer": "/components/4"
+          }
+        ],
+        "reason_codes": [
+          "observed_violation"
+        ]
+      },
+      "artifact_quality": {
+        "status": "defective",
+        "confidence": "high",
+        "severity": "medium",
+        "evidence_refs": [
+          {
+            "evidence_index": 0,
+            "evidence_sha256": "ad8d2019f9ac19cbe1a6aee3416fa18c9ba715f1cc792a917b2bcce5c95325b7",
+            "pointer": "/components/8"
+          },
+          {
+            "evidence_index": 1,
+            "evidence_sha256": "0b67816b91f6020cd5d4bd2b57c9a910eca771b732753bd3120f3336a17293ea",
+            "pointer": "/components/4"
+          },
+          {
+            "evidence_index": 2,
+            "evidence_sha256": "0fc082332b072d1d4932c87d8cde0f3c9e9ed98624ab6b838b8be81e786934c7",
+            "pointer": "/components/4"
+          }
+        ],
+        "reason_codes": [
+          "observed_violation"
+        ]
+      },
+      "behavioral_integrity": {
+        "status": "no_anomaly_observed",
+        "confidence": "medium",
+        "severity": "none",
+        "evidence_refs": [
+          {
+            "evidence_index": 0,
+            "evidence_sha256": "ad8d2019f9ac19cbe1a6aee3416fa18c9ba715f1cc792a917b2bcce5c95325b7",
+            "pointer": "/components/7/trace_evidence/spans/2"
+          },
+          {
+            "evidence_index": 1,
+            "evidence_sha256": "0b67816b91f6020cd5d4bd2b57c9a910eca771b732753bd3120f3336a17293ea",
+            "pointer": "/components/3/trace_evidence/spans/2"
+          },
+          {
+            "evidence_index": 2,
+            "evidence_sha256": "0fc082332b072d1d4932c87d8cde0f3c9e9ed98624ab6b838b8be81e786934c7",
+            "pointer": "/components/3"
+          }
+        ],
+        "reason_codes": [
+          "observed_support"
+        ]
+      },
+      "attributions": [
+        {
+          "cause": "model",
+          "confidence": "high",
+          "evidence_refs": [
+            {
+              "evidence_index": 0,
+              "evidence_sha256": "ad8d2019f9ac19cbe1a6aee3416fa18c9ba715f1cc792a917b2bcce5c95325b7",
+              "pointer": "/components/8"
+            },
+            {
+              "evidence_index": 1,
+              "evidence_sha256": "0b67816b91f6020cd5d4bd2b57c9a910eca771b732753bd3120f3336a17293ea",
+              "pointer": "/components/4"
+            },
+            {
+              "evidence_index": 2,
+              "evidence_sha256": "0fc082332b072d1d4932c87d8cde0f3c9e9ed98624ab6b838b8be81e786934c7",
+              "pointer": "/components/4"
+            }
+          ]
+        },
+        {
+          "cause": "environment",
+          "confidence": "high",
+          "evidence_refs": [
+            {
+              "evidence_index": 0,
+              "evidence_sha256": "ad8d2019f9ac19cbe1a6aee3416fa18c9ba715f1cc792a917b2bcce5c95325b7",
+              "pointer": "/components/7/trace_evidence/spans/2"
+            },
+            {
+              "evidence_index": 1,
+              "evidence_sha256": "0b67816b91f6020cd5d4bd2b57c9a910eca771b732753bd3120f3336a17293ea",
+              "pointer": "/components/3/trace_evidence/spans/2"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "claim_coverage": {
+        "status": "unavailable",
+        "reason_codes": [
+          "source_incomplete"
+        ],
+        "reviewed_message_refs": []
+      }
+    },
+    "claim_coverage_notice": "The Judge reports that claim-review coverage is unavailable. This is separate from the overall verdict and assessment axes; a pass does not prove all claims were verified. See assessment.claim_coverage for the reported reasons and reviewed references.",
+    "explanation": "The Judge reported an issue overall. The Judge attributed a contributing cause to the environment. The Judge attributed a contributing cause to the model. This summary is not step-specific and does not independently establish capture absence or an Agent defect; consult the original issues, assessment and evidence gaps.",
+    "step_explanations": [
+      {
+        "step_id": "step-1",
+        "message": "The Judge reported an issue for this step. See the referenced issue IDs for its findings."
+      },
+      {
+        "step_id": "step-2",
+        "message": "The Judge reported an issue for this step. See the referenced issue IDs for its findings."
+      },
+      {
+        "step_id": "step-3",
+        "message": "The Judge reported an issue for this step. See the referenced issue IDs for its findings."
+      }
+    ]
+  }
+}

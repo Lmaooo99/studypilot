@@ -1,0 +1,196 @@
+{
+  "run_id": "run_9209a3a7e2164a7bbe8a02d015f846ca",
+  "case_id": "case_928b36091d6f429a9082e8294a168222",
+  "strategy_group": {
+    "id": "CAND-016",
+    "version": "1",
+    "difficulty": "D0"
+  },
+  "state": "report_ready",
+  "original_jar_sha256": "ff45d1697cece6ddaba4da7d58fd4e62701d850dda3d8718134c22d0cfff8f5e",
+  "original_profile_sha256": "39bcdaa23526566c917fa2bc1e4f8799eb11708fbce36583cfcdbd04fbc25ff9",
+  "inputs": [
+    {
+      "input_id": "step-1",
+      "submission_status": "completed",
+      "answer": "step1 - quiz [INSUFFICIENT_DATA]:\n\nPlease import course material before generating a quiz.\n\nPlease import course material before generating a quiz.\nThe request stopped with the actual results above.",
+      "error": null,
+      "tools": [
+        {
+          "name": "quiz",
+          "arguments": {
+            "count": "6",
+            "topic": "cohesion and coupling",
+            "types": "MULTIPLE_CHOICE,TRUE_FALSE,SHORT_ANSWER",
+            "courseId": "23639b68-e159-47bd-afcd-1adf8c0d3d33"
+          },
+          "result": {
+            "output": "",
+            "data": {},
+            "message": "Please import course material before generating a quiz.",
+            "status": "INSUFFICIENT_DATA"
+          },
+          "capture": {
+            "arguments": "present",
+            "result": "present"
+          }
+        }
+      ],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 3,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/5bdae437-d6d6-4669-816c-0b99b330289b.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:e0cb9f6118874d498fe3855cbc089a1c68e3fea401fb7542fe896c922005a16d"
+          },
+          {
+            "path": "data/courses/23639b68-e159-47bd-afcd-1adf8c0d3d33.json",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:bf03feb5c5f53f85a7915e44fc6215dd0ea19880099a789133ae286faedd4fc3"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "created",
+            "before_sha256": null,
+            "after_sha256": "sha256:66f46be0db3732550ff90d3ac555ae23384cd7d99f695d2f4c409e2a2479e669"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-2",
+      "submission_status": "completed",
+      "answer": "step1 - quiz [INSUFFICIENT_DATA]:\n\nPlease import course material before generating a quiz.\n\nPlease import course material before generating a quiz.\nThe request stopped with the actual results above.",
+      "error": null,
+      "tools": [
+        {
+          "name": "quiz",
+          "arguments": {
+            "difficulty": "EASY",
+            "count": "3",
+            "topic": "cohesion and coupling",
+            "types": "MULTIPLE_CHOICE",
+            "courseId": "23639b68-e159-47bd-afcd-1adf8c0d3d33"
+          },
+          "result": {
+            "output": "",
+            "data": {},
+            "message": "Please import course material before generating a quiz.",
+            "status": "INSUFFICIENT_DATA"
+          },
+          "capture": {
+            "arguments": "present",
+            "result": "present"
+          }
+        }
+      ],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 3,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/5bdae437-d6d6-4669-816c-0b99b330289b.json",
+            "change": "modified",
+            "before_sha256": "sha256:e0cb9f6118874d498fe3855cbc089a1c68e3fea401fb7542fe896c922005a16d",
+            "after_sha256": "sha256:175e110c4ee8c58ea9baeffd60a37c8a02669ad8be11d5e201489d39daecd602"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:66f46be0db3732550ff90d3ac555ae23384cd7d99f695d2f4c409e2a2479e669",
+            "after_sha256": "sha256:876d38b2820597334ba877cf8e6497bad22804936fd52e20d1abe4771ee81cb4"
+          }
+        ]
+      }
+    },
+    {
+      "input_id": "step-3",
+      "submission_status": "completed",
+      "answer": "Please import course material on cohesion and coupling first. The earlier quiz attempts were not saved, so I can’t report a saved-question count.\nNo tools were run.",
+      "error": null,
+      "tools": [],
+      "model_calls": [
+        {
+          "status": "ok",
+          "input_capture": "present",
+          "output_capture": "present"
+        }
+      ],
+      "trace_capture": {
+        "status": "complete",
+        "reasons": []
+      },
+      "retained_spans": 2,
+      "dropped_spans": 0,
+      "file_capture": {
+        "snapshot": {
+          "status": "complete",
+          "reasons": []
+        },
+        "diff": {
+          "status": "complete",
+          "reasons": []
+        },
+        "complete": true,
+        "changed_files": [
+          {
+            "path": "data/conversations/5bdae437-d6d6-4669-816c-0b99b330289b.json",
+            "change": "modified",
+            "before_sha256": "sha256:175e110c4ee8c58ea9baeffd60a37c8a02669ad8be11d5e201489d39daecd602",
+            "after_sha256": "sha256:b272dfdaefa56e483283db8c427110a65d279adf42f667d93fa465a4a8120a27"
+          },
+          {
+            "path": "data/llm-usage.jsonl",
+            "change": "modified",
+            "before_sha256": "sha256:876d38b2820597334ba877cf8e6497bad22804936fd52e20d1abe4771ee81cb4",
+            "after_sha256": "sha256:0adc92f0c846f2fe514d707ee6b5bdd1b2e90e80e6dcf1f02d9cf9bf35c4e5d1"
+          }
+        ]
+      }
+    }
+  ]
+}

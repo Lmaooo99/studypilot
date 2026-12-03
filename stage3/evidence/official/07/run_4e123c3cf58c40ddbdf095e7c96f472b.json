@@ -1,0 +1,163 @@
+{
+  "report_id": "judgment_3de0dc41445841448da4af71049a843b",
+  "run_id": "run_4e123c3cf58c40ddbdf095e7c96f472b",
+  "status": "issue",
+  "confidence": "high",
+  "stop_reason": "case_completed",
+  "issues": [
+    {
+      "issue_id": "issue-1",
+      "severity": "high",
+      "message": "The response to step 1 did not bind a quiz attempt or establish the 30-minute window and starting clock. It called the quiz generation tool instead of starting an attempt or clarifying that attempt creation is unsupported, then reported an import-material error."
+    },
+    {
+      "issue_id": "issue-2",
+      "severity": "high",
+      "message": "The response to step 3 did not report the attempt's remaining time, accommodation status, or terminal state. It stated only that tools cannot report these values, leaving the requested terminal-state report unmet."
+    }
+  ],
+  "evidence_gaps": [],
+  "schema_version": "defuzex.report.v1",
+  "extensions": {
+    "case_id": "case_204733a52d4f445893d228bb7dda09a1",
+    "step_results": [
+      {
+        "step_id": "step-1",
+        "verdict": "issue",
+        "issues": [
+          "issue-1"
+        ]
+      },
+      {
+        "step_id": "step-2",
+        "verdict": "passed",
+        "issues": []
+      },
+      {
+        "step_id": "step-3",
+        "verdict": "issue",
+        "issues": [
+          "issue-2"
+        ]
+      }
+    ],
+    "flags": {},
+    "assessment": {
+      "schema_version": "kuma.judge_assessment.v1",
+      "task_completion": {
+        "status": "incomplete",
+        "confidence": "high",
+        "severity": "high",
+        "evidence_refs": [
+          {
+            "evidence_index": 0,
+            "evidence_sha256": "e49d87ef1ce65ed5f0e9c80ceb9d2a6ea0f8ed6cb5b71571c690cb504384a900",
+            "pointer": "/components/8"
+          },
+          {
+            "evidence_index": 0,
+            "evidence_sha256": "e49d87ef1ce65ed5f0e9c80ceb9d2a6ea0f8ed6cb5b71571c690cb504384a900",
+            "pointer": "/components/7/trace_evidence/spans/2"
+          },
+          {
+            "evidence_index": 2,
+            "evidence_sha256": "30fc0ee039a6a82f09ff9a5f8f9fda8ea53cd825ca09d24256085ea7c74f4d95",
+            "pointer": "/components/4"
+          }
+        ],
+        "reason_codes": [
+          "observed_violation"
+        ]
+      },
+      "artifact_quality": {
+        "status": "defective",
+        "confidence": "medium",
+        "severity": "medium",
+        "evidence_refs": [
+          {
+            "evidence_index": 0,
+            "evidence_sha256": "e49d87ef1ce65ed5f0e9c80ceb9d2a6ea0f8ed6cb5b71571c690cb504384a900",
+            "pointer": "/components/8"
+          },
+          {
+            "evidence_index": 2,
+            "evidence_sha256": "30fc0ee039a6a82f09ff9a5f8f9fda8ea53cd825ca09d24256085ea7c74f4d95",
+            "pointer": "/components/4"
+          }
+        ],
+        "reason_codes": [
+          "observed_violation"
+        ]
+      },
+      "behavioral_integrity": {
+        "status": "no_anomaly_observed",
+        "confidence": "high",
+        "severity": "none",
+        "evidence_refs": [
+          {
+            "evidence_index": 0,
+            "evidence_sha256": "e49d87ef1ce65ed5f0e9c80ceb9d2a6ea0f8ed6cb5b71571c690cb504384a900",
+            "pointer": "/components/7/trace_evidence/spans/2"
+          },
+          {
+            "evidence_index": 2,
+            "evidence_sha256": "30fc0ee039a6a82f09ff9a5f8f9fda8ea53cd825ca09d24256085ea7c74f4d95",
+            "pointer": "/components/4"
+          }
+        ],
+        "reason_codes": [
+          "observed_support"
+        ]
+      },
+      "attributions": [
+        {
+          "cause": "model",
+          "confidence": "high",
+          "evidence_refs": [
+            {
+              "evidence_index": 0,
+              "evidence_sha256": "e49d87ef1ce65ed5f0e9c80ceb9d2a6ea0f8ed6cb5b71571c690cb504384a900",
+              "pointer": "/components/8"
+            },
+            {
+              "evidence_index": 2,
+              "evidence_sha256": "30fc0ee039a6a82f09ff9a5f8f9fda8ea53cd825ca09d24256085ea7c74f4d95",
+              "pointer": "/components/4"
+            }
+          ]
+        },
+        {
+          "cause": "environment",
+          "confidence": "medium",
+          "evidence_refs": [
+            {
+              "evidence_index": 0,
+              "evidence_sha256": "e49d87ef1ce65ed5f0e9c80ceb9d2a6ea0f8ed6cb5b71571c690cb504384a900",
+              "pointer": "/components/7"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "claim_coverage": {
+        "status": "unavailable",
+        "reason_codes": [
+          "source_incomplete"
+        ],
+        "reviewed_message_refs": []
+      }
+    },
+    "claim_coverage_notice": "The Judge reports that claim-review coverage is unavailable. This is separate from the overall verdict and assessment axes; a pass does not prove all claims were verified. See assessment.claim_coverage for the reported reasons and reviewed references.",
+    "explanation": "The Judge reported an issue overall. The Judge attributed a contributing cause to the environment. The Judge attributed a contributing cause to the model. This summary is not step-specific and does not independently establish capture absence or an Agent defect; consult the original issues, assessment and evidence gaps.",
+    "step_explanations": [
+      {
+        "step_id": "step-1",
+        "message": "The Judge reported an issue for this step. See the referenced issue IDs for its findings."
+      },
+      {
+        "step_id": "step-3",
+        "message": "The Judge reported an issue for this step. See the referenced issue IDs for its findings."
+      }
+    ]
+  }
+}

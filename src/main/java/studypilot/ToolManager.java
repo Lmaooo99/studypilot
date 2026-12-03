@@ -107,6 +107,9 @@ public class ToolManager {
         try {
             if (step.getToolName().equals("quiz")) {
                 validateQuiz(values);
+                validateFormat(values, "brief");
+            } else if (step.getToolName().equals("progress")) {
+                validateFormat(values, "handoff");
             } else if (step.getToolName().equals("studyPlan")) {
                 validateStudyPlan(values);
             } else if (step.getToolName().equals("summarize")) {
@@ -116,6 +119,13 @@ public class ToolManager {
             return "Invalid argument values for " + step.getToolName() + ": " + e.getMessage();
         }
         return "";
+    }
+
+    private void validateFormat(Map<String, String> values, String supported) {
+        String format = values.get("format");
+        if (format != null && !isReference(format) && !supported.equals(format)) {
+            throw new IllegalArgumentException("The optional format must be " + supported + ".");
+        }
     }
 
     private void validateQuiz(Map<String, String> values) {
@@ -240,11 +250,15 @@ public class ToolManager {
         Map<String, String> arguments = step.getArguments();
         arguments.put("courseId", courseId);
         try {
-            return tools.get(step.getToolName()).execute(arguments);
+            return callTool(tools.get(step.getToolName()), arguments);
         } catch (IllegalArgumentException | DateTimeException e) {
             return new ToolResult(ResultStatus.FAILED, "", e.getMessage(), new HashMap<String, String>(), false);
         } catch (IllegalStateException e) {
             return new ToolResult(ResultStatus.FAILED, "", e.getMessage());
         }
+    }
+
+    ToolResult callTool(Tool tool, Map<String, String> arguments) {
+        return tool.execute(arguments);
     }
 }

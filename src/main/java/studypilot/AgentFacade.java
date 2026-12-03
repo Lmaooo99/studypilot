@@ -27,6 +27,10 @@ public class AgentFacade {
     }
 
     public AgentFacade(AppConfig config, LLMClient llmClient) {
+        this(config, llmClient, new ToolManager());
+    }
+
+    AgentFacade(AppConfig config, LLMClient llmClient, ToolManager tools) {
         courseRepository = new CourseRepository(config.getDataDirectory());
         PromptTemplates templates = new PromptTemplates();
         ResponseParser parser = new ResponseParser();
@@ -55,13 +59,12 @@ public class AgentFacade {
         weakTopicAnalyzer = new WeakTopicAnalyzer(progressTracker, llmClient, templates, config.getWeakTopicMinResults());
         studyPlanGenerator = new StudyPlanGenerator(courseService, progressTracker, llmClient, templates, parser,
                 planRepository, config.getWeakTopicMinResults());
-        ToolManager tools = new ToolManager();
         tools.registerTool(new SummarizeTool(courseService, summaryService));
         tools.registerTool(new AnswerTool(courseService, questionAnswerService));
         tools.registerTool(new QuizTool(courseService, quizService));
         tools.registerTool(new WeakTopicTool(courseService, weakTopicAnalyzer));
         tools.registerTool(new StudyPlanTool(courseService, studyPlanGenerator));
-        tools.registerTool(new ProgressTool(courseService, progressTracker));
+        tools.registerTool(new ProgressTool(courseService, progressTracker, config.getWeakTopicMinResults()));
         AgentPlanner planner = new AgentPlanner(llmClient, tools, templates, parser, courseService);
         agentController = new AgentController(planner, tools, new MemoryManager(new MemoryRepository(config.getDataDirectory())));
     }
